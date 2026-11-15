@@ -1,0 +1,1136 @@
+{
+  "format": 1,
+  "theme": "theme-single",
+  "store": {
+    "name": "Rillmere",
+    "tagline": "Just add water.",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@rillmere.example",
+    "phone": "+1 503 555 0148",
+    "address": {
+      "address1": "418 Alder Mill Road, Unit 3",
+      "city": "Portland",
+      "state": "OR",
+      "zip": "97214",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA"
+    ],
+    "shipping": {
+      "name": "Standard shipping",
+      "price": 5,
+      "free_over": 40
+    },
+    "voice": "Calm, clear and a little wry. Short sentences and plain words. Facts before adjectives, no green superlatives, no exclamation marks. We talk like a friend who happens to know chemistry.",
+    "policies": {
+      "refund": "<p>Try Rillmere for 30 days. If it isn't for you, write to hello@rillmere.example within 30 days of delivery and we'll refund your order in full, opened or not. You don't need to send tablets back; glass bottles and brushes come back to us with a prepaid label.</p><p>Refunds go back to the original payment method within five working days of approval.</p>",
+      "shipping": "<p>We ship from Portland, Oregon to the United States and Canada.</p><ul><li>Free on orders over $40, otherwise $5.</li><li>Usually 2 to 5 working days in the United States and 5 to 9 in Canada. Duties to Canada are included.</li></ul><p>Tablets ship in a flat paper sleeve that fits most letterboxes. Subscription orders ship on the same day of the month as your first order.</p>",
+      "privacy": "<p>We collect what we need to send your order and run your account: your name, email, shipping address and order history. Payments are handled by our payment provider; we never see or store your full card number.</p><p>We don't sell your data. We send marketing email only if you sign up for it, and every email has a one-click unsubscribe. To see or delete your data, write to hello@rillmere.example.</p>",
+      "terms": "<p>These terms cover purchases from rillmere.example. Prices are in US dollars and include the tablets, bottles and tools described on each page.</p><p>Subscriptions renew at the interval you choose until you pause or cancel them in your account; changes made at least two days before a renewal apply to that renewal. Rillmere cleaning tablets are for household surfaces as described on the pack. Keep them away from children and pets and out of your eyes.</p>"
+    }
+  },
+  "art_direction": "Bright, clean product and lifestyle photography for a fictional plant-based cleaning brand. Soft natural daylight from a window, gentle shadows, airy and calm. Palette: warm white and pale lilac backdrops, matte white ceramic, clear glass, light beech and oak wood, with small accents of deep violet (the brand colour) in a cloth, a ribbon or a background panel. Real-photo style, 50 mm or 85 mm lens, shallow depth of field, crisp focus on the product. Minimal, tidy compositions with one or two props at most. Hands may appear (no faces, no identifiable people). Packs and bottles have no text: plain paper sleeves and unlabelled glass, or a blank violet band. Avoid: any text, letters, numbers, logos, labels, watermarks, brand marks, plastic bottles, splash and bubble clichés, blue water effects, clutter, harsh flash, oversaturated colour.",
+  "attributes": [
+    {
+      "id": "makes",
+      "name": "Makes",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "scent",
+      "name": "Scent",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Fig & cedar",
+        "Sea salt",
+        "Unscented"
+      ]
+    },
+    {
+      "id": "surfaces",
+      "name": "Use on",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "material",
+      "name": "Material",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "packaging",
+      "name": "Packaging",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "tablets",
+      "name": "Cleaning tablets",
+      "description": "One tablet, one bottle of tap water, one fresh spray. Each pack makes six.",
+      "parent": null,
+      "image": {
+        "alt": "Paper sleeves of cleaning tablets fanned out, a few tablets beside them",
+        "prompt": "Three flat unlabelled paper sleeves of cleaning tablets fanned out on a pale lilac surface, a few round white tablets beside them, soft window light from the left",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "bottles-tools",
+      "name": "Bottles & tools",
+      "description": "Glass bottles you keep for years and tools made of wood, not plastic.",
+      "parent": null,
+      "image": {
+        "alt": "A clear and an amber glass spray bottle beside a beechwood scrub brush",
+        "prompt": "A clear glass spray bottle, an amber glass spray bottle and a beechwood scrub brush standing on a light oak shelf against a warm white wall",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "kits",
+      "name": "Kits & gifts",
+      "description": "Everything to start, in one box.",
+      "parent": null,
+      "image": {
+        "alt": "A kit in an open kraft box: two glass bottles and tablet sleeves",
+        "prompt": "An open plain kraft box holding two glass spray bottles and paper tablet sleeves, tied with a deep violet ribbon, on a white linen tablecloth",
+        "size": "1536x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "everyday-cleaning-tablets",
+      "name": "Everyday Cleaning Tablets",
+      "description_html": "<p>A plant-based multi-surface spray that ships as six small tablets instead of six heavy bottles. Drop one into 500 ml of tap water, wait ten minutes, and clean counters, tiles, sealed wood and glass hobs.</p><h3>How to use</h3><p>Fill a glass spray bottle with 500 ml of lukewarm tap water. Drop in one tablet and leave the cap off for ten minutes while it dissolves. Spray, wipe with a damp cloth, done. No rinsing on most surfaces.</p><h3>What's inside</h3><p>Coconut-derived glucoside (a mild plant-based cleaner), citric acid, sodium bicarbonate, and fig and cedar essential oils. No dyes, no phosphates, no synthetic fragrance.</p><h3>Good to know</h3><p>One tablet makes one 500 ml bottle, about two to three weeks of daily kitchen cleaning. Test on a hidden spot before using on natural stone or unsealed wood.</p>",
+      "price": 18.0,
+      "sale_price": null,
+      "categories": [
+        "tablets"
+      ],
+      "tags": [
+        "bestseller",
+        "refill"
+      ],
+      "attributes": {
+        "makes": "6 bottles (500 ml each)",
+        "scent": "Fig & cedar",
+        "surfaces": "Counters, tiles, sealed wood, glass hobs",
+        "packaging": "Compostable paper sleeve"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every month",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 15.3,
+          "trial_days": 0
+        },
+        {
+          "name": "Every 2 months",
+          "interval": "monthly",
+          "interval_count": 2,
+          "price": 16.2,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 2,
+          "price": 16.5
+        },
+        {
+          "min": 3,
+          "price": 15.0
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [
+        "starter-kit"
+      ],
+      "cross_sells": [
+        {
+          "product": "glass-spray-bottle",
+          "discount_percent": null
+        },
+        {
+          "product": "beechwood-scrub-brush",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A single flat unlabelled paper sleeve of cleaning tablets lying on a pale lilac surface, six round white tablets arranged in a neat row beside it, soft overhead daylight, square product shot",
+          "alt": "Everyday Cleaning Tablets: a paper sleeve and six tablets",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A round white tablet dissolving with fine fizz in the water of a clear unlabelled glass spray bottle on a light oak kitchen counter, morning window light, close-up",
+          "alt": "A tablet dissolving in a glass spray bottle",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A hand holding an unlabelled clear glass spray bottle and misting a pale stone kitchen counter, a folded deep violet cloth nearby, soft daylight, no face visible",
+          "alt": "Spraying a kitchen counter",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "starter-kit",
+      "name": "The Starter Kit",
+      "description_html": "<p>Two clear glass spray bottles and two packs of Everyday Cleaning Tablets: twelve bottles of spray, and nothing to throw away.</p><h3>How to use</h3><p>Fill a bottle with tap water, drop in a tablet, wait ten minutes. Keep the second bottle in the bathroom or under the sink.</p><h3>What's inside</h3><p>Two 500 ml glass spray bottles with recycled-aluminium triggers, and two sleeves of six Everyday Cleaning Tablets (fig and cedar).</p><h3>Good to know</h3><p>Arrives in a plain kraft box with a violet ribbon, ready to give.</p>",
+      "price": 48.0,
+      "sale_price": null,
+      "categories": [
+        "kits"
+      ],
+      "tags": [
+        "gift"
+      ],
+      "attributes": {
+        "makes": "12 bottles (500 ml each)",
+        "packaging": "Recycled kraft box"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 24,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "glass-spray-bottle",
+          "quantity": 2
+        },
+        {
+          "product": "everyday-cleaning-tablets",
+          "quantity": 2
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "beechwood-scrub-brush",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "An open kraft gift box with two clear unlabelled glass spray bottles and two plain paper tablet sleeves inside, tied with a deep violet ribbon, on warm white linen, top-down",
+          "alt": "The Starter Kit in its gift box",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Two clear unlabelled glass spray bottles side by side on a sunny bathroom windowsill next to a small green plant, soft daylight",
+          "alt": "Two glass spray bottles on a windowsill",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "glass-spray-bottle",
+      "name": "Glass Spray Bottle",
+      "description_html": "<p>A 500 ml bottle in thick clear glass with a fine-mist trigger in recycled aluminium. Buy it once.</p><h3>How to use</h3><p>Fill to the shoulder with tap water and drop in any Rillmere tablet.</p><h3>What's inside</h3><p>Soda-lime glass, recycled aluminium trigger with a stainless steel spring, silicone seal.</p><h3>Good to know</h3><p>Dishwasher-safe bottle (top rack); rinse the trigger by spraying clean water through it.</p>",
+      "price": 14.0,
+      "sale_price": null,
+      "categories": [
+        "bottles-tools"
+      ],
+      "tags": [],
+      "attributes": {
+        "material": "Glass and recycled aluminium",
+        "packaging": "Paper wrap"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "starter-kit"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A single clear unlabelled glass spray bottle with a brushed aluminium trigger standing on a pale lilac backdrop, soft studio daylight, centred product shot",
+          "alt": "Glass Spray Bottle",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "tinted-glass-bottle",
+      "name": "Tinted Glass Bottle",
+      "description_html": "<p>The same 500 ml bottle in tinted glass, for the bottle that lives out on the counter.</p><h3>How to use</h3><p>Fill with tap water and drop in a tablet. Tinted glass also keeps essential oils fresher in a sunny spot.</p><h3>What's inside</h3><p>Tinted soda-lime glass, recycled aluminium trigger with a stainless steel spring, silicone seal.</p><h3>Good to know</h3><p>Each colour is mixed into the glass, so it won't chip or fade.</p>",
+      "price": 16.0,
+      "sale_price": null,
+      "categories": [
+        "bottles-tools"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "material": "Tinted glass and recycled aluminium",
+        "packaging": "Paper wrap"
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Amber",
+              "price": 0,
+              "color": "#8a5a2b"
+            },
+            {
+              "name": "Smoke",
+              "price": 0,
+              "color": "#5b5b63"
+            },
+            {
+              "name": "Sage",
+              "price": 0,
+              "color": "#9aab94"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 30,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three unlabelled glass spray bottles in amber, smoky grey and soft sage green glass standing in a row on light oak, warm white wall behind, soft daylight",
+          "alt": "Tinted Glass Bottles in amber, smoke and sage",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "An amber unlabelled glass spray bottle beside a stack of folded white linen towels on a bathroom shelf, soft daylight",
+          "alt": "An amber bottle on a bathroom shelf",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "bathroom-tablets",
+      "name": "Bathroom Tablets",
+      "description_html": "<p>A slightly stronger formula for tiles, taps and shower glass, with a clean sea-salt scent.</p><h3>How to use</h3><p>Dissolve one tablet in 500 ml of tap water for ten minutes. Spray, leave for a minute on limescale, then wipe and rinse.</p><h3>What's inside</h3><p>Coconut-derived glucoside, citric acid (a little more than Everyday, for limescale), sodium bicarbonate and a sea-salt scent made from essential oils.</p><h3>Good to know</h3><p>Not for natural stone, marble or brass.</p>",
+      "price": 18.0,
+      "sale_price": 15.0,
+      "categories": [
+        "tablets"
+      ],
+      "tags": [
+        "sale"
+      ],
+      "attributes": {
+        "makes": "6 bottles (500 ml each)",
+        "scent": "Sea salt",
+        "surfaces": "Tiles, taps, shower glass, ceramic",
+        "packaging": "Compostable paper sleeve"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "glass-spray-bottle",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A plain paper sleeve of cleaning tablets and three white tablets on a white ceramic bathroom ledge beside a folded pale grey towel, cool soft daylight",
+          "alt": "Bathroom Tablets on a bathroom ledge",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "glass-mirror-tablets",
+      "name": "Glass & Mirror Tablets",
+      "description_html": "<p>A streak-free spray for windows, mirrors and screens, with no scent at all.</p><h3>How to use</h3><p>Dissolve one tablet in 500 ml of tap water for ten minutes. Spray lightly and buff with a dry cloth.</p><h3>What's inside</h3><p>Coconut-derived glucoside, citric acid and a touch of plant-based alcohol for a fast, streak-free dry.</p><h3>Good to know</h3><p>Spray onto the cloth, not the screen, for laptops and phones.</p>",
+      "price": 18.0,
+      "sale_price": null,
+      "categories": [
+        "tablets"
+      ],
+      "tags": [],
+      "attributes": {
+        "makes": "6 bottles (500 ml each)",
+        "scent": "Unscented",
+        "surfaces": "Windows, mirrors, screens",
+        "packaging": "Compostable paper sleeve"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A clear unlabelled glass spray bottle reflected in a spotless round mirror on a warm white wall, soft daylight, a white tablet beside it on a narrow shelf",
+          "alt": "Glass & Mirror Tablets by a round mirror",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "dish-soap-concentrate",
+      "name": "Dish Soap Concentrate",
+      "description_html": "<p>A thick plant-based dish soap you mix yourself: one scoop of powder and warm water make a full bottle.</p><h3>How to use</h3><p>Add one level scoop to your soap bottle, top up with warm water and swirl. Use a small squeeze per sink of dishes.</p><h3>What's inside</h3><p>Coconut and corn-derived surfactants, sodium bicarbonate and fig and cedar essential oils, as a fine powder in a refillable tin.</p><h3>Good to know</h3><p>250 g makes about eight bottles; 500 g about sixteen.</p>",
+      "price": 16.0,
+      "sale_price": null,
+      "categories": [
+        "tablets"
+      ],
+      "tags": [],
+      "attributes": {
+        "scent": "Fig & cedar",
+        "packaging": "Refillable steel tin"
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "250 g",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "500 g",
+              "price": 9,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "beechwood-scrub-brush",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A plain matte white steel tin with its lid off showing fine white powder and a small wooden scoop, on a light oak counter beside a stack of clean white plates, soft daylight",
+          "alt": "Dish Soap Concentrate in its tin",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A hand pouring warm water into an unlabelled clear glass soap dispenser beside a kitchen sink, soft morning light, no face visible",
+          "alt": "Mixing a bottle of dish soap",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "beechwood-scrub-brush",
+      "name": "Beechwood Scrub Brush",
+      "description_html": "<p>A palm-sized brush in oiled beechwood with firm plant-fibre bristles, for pans, grout and the corners a cloth misses.</p><h3>How to use</h3><p>Wet the bristles, add a spray or a drop of dish soap, and scrub. Rinse and stand it on its end to dry.</p><h3>What's inside</h3><p>FSC-certified beechwood and tampico (agave) fibre.</p><h3>Good to know</h3><p>When the bristles wear out, the whole brush can go in the compost.</p>",
+      "price": 9.0,
+      "sale_price": null,
+      "categories": [
+        "bottles-tools"
+      ],
+      "tags": [],
+      "attributes": {
+        "material": "Beechwood and agave fibre",
+        "packaging": "Paper band"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small oiled beechwood scrub brush with natural pale bristles lying on a light grey stone counter next to a folded deep violet cloth, soft daylight, close product shot",
+          "alt": "Beechwood Scrub Brush",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    },
+    {
+      "slug": "compostable-sponge-cloths",
+      "name": "Compostable Sponge Cloths",
+      "description_html": "<p>A set of three cellulose sponge cloths that soak up spills, rinse clean and replace a stack of paper towels.</p><h3>How to use</h3><p>Wet, wring and wipe. Rinse after use and let dry flat. Machine-wash at 60°C to refresh.</p><h3>What's inside</h3><p>Cellulose and cotton, with no plastic fibres.</p><h3>Good to know</h3><p>Arriving in early December. Order now and we'll send them as soon as they land.</p>",
+      "price": 12.0,
+      "sale_price": null,
+      "categories": [
+        "bottles-tools"
+      ],
+      "tags": [
+        "coming-soon"
+      ],
+      "attributes": {
+        "material": "Cellulose and cotton",
+        "packaging": "Paper band"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three folded sponge cloths in pale lilac, warm white and deep violet stacked on a light oak counter, soft daylight, simple product shot",
+          "alt": "Compostable Sponge Cloths in three colours",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "simple"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "our-story",
+      "title": "Our story",
+      "template": null,
+      "content_html": "<p>Rillmere started at a kitchen table in Portland with a simple question: why does a bottle of cleaning spray weigh a kilo when almost all of it is water?</p><p>Most sprays are more than ninety percent water. We pressed everything else into a tablet the size of a coin and let your tap do the rest. The tablets travel flat, the bottles stay home for years, and nothing heavy crosses the country by truck.</p><h2>What we won't do</h2><p>No synthetic fragrance, no dyes, no plastic bottles, and no claims we can't stand behind. If a surface needs something stronger, we'll say so.</p><p>We're a small team of five. Every order is packed in our workshop on Alder Mill Road.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "template": "contact",
+      "content_html": "<p>Questions about an order, a subscription or a stubborn stain? Write to hello@rillmere.example and a real person will answer within one working day.</p>"
+    },
+    {
+      "slug": "shipping",
+      "title": "Shipping",
+      "template": null,
+      "content_html": "<p>We ship from Portland, Oregon to the United States and Canada.</p><ul><li>Free on orders over $40, otherwise $5.</li><li>Usually 2 to 5 working days in the United States and 5 to 9 in Canada. Duties to Canada are included.</li></ul><p>Tablets ship in a flat paper sleeve that fits most letterboxes. Subscription orders ship on the same day of the month as your first order.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "why-tablets-not-bottles",
+        "title": "Why we ship tablets, not bottles",
+        "date": "2026-10-08",
+        "tags": [
+          "behind the scenes"
+        ],
+        "content_html": "<p>A typical bottle of multi-surface spray is mostly tap water that has been bottled, boxed and driven across the country. A Rillmere tablet weighs four grams.</p><p>Shipping the tablet instead of the water means smaller boxes, lighter trucks and no plastic bottle at the end. You keep one glass bottle and refill it for years.</p><h2>Does it clean as well?</h2><p>Yes, for everyday kitchen and bathroom cleaning. The active ingredients are the same kind used in plant-based sprays; we just leave out the water until it reaches you.</p>",
+        "image": {
+          "prompt": "A single white cleaning tablet resting in the palm of an open hand above a light oak counter, a clear glass spray bottle softly out of focus behind, warm daylight, no face visible",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "ten-minute-sunday-reset",
+        "title": "A ten-minute Sunday reset",
+        "date": "2026-10-29",
+        "tags": [
+          "routines"
+        ],
+        "content_html": "<p>Ten minutes, one bottle, three rooms. Start in the kitchen: clear the counter, spray, wipe. Then the bathroom: taps, sink and the mirror. Finish with the hall table and the handles everyone touches.</p><p>Set a timer. Stop when it rings. The point is a fresh start to the week, not a deep clean.</p>",
+        "image": {
+          "prompt": "A tidy bright kitchen on a Sunday morning, a clear glass spray bottle and a folded deep violet cloth on a clean pale stone counter, a small vase of greenery, soft daylight",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Shop",
+        "type": "product",
+        "value": "everyday-cleaning-tablets",
+        "items": []
+      },
+      {
+        "name": "Kits",
+        "type": "category",
+        "value": "kits",
+        "items": []
+      },
+      {
+        "name": "Bottles & tools",
+        "type": "category",
+        "value": "bottles-tools",
+        "items": []
+      },
+      {
+        "name": "Our story",
+        "type": "page",
+        "value": "our-story",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Everyday Cleaning Tablets",
+            "type": "product",
+            "value": "everyday-cleaning-tablets",
+            "items": []
+          },
+          {
+            "name": "The Starter Kit",
+            "type": "product",
+            "value": "starter-kit",
+            "items": []
+          },
+          {
+            "name": "All products",
+            "type": "url",
+            "value": "/products",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "contact",
+        "items": [
+          {
+            "name": "Contact",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          },
+          {
+            "name": "Shipping",
+            "type": "page",
+            "value": "shipping",
+            "items": []
+          },
+          {
+            "name": "Returns",
+            "type": "url",
+            "value": "/policies/refund",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Rillmere",
+        "type": "page",
+        "value": "our-story",
+        "items": [
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "our-story",
+            "items": []
+          },
+          {
+            "name": "Journal",
+            "type": "url",
+            "value": "/blogs/journal",
+            "items": []
+          },
+          {
+            "name": "Privacy",
+            "type": "url",
+            "value": "/policies/privacy",
+            "items": []
+          },
+          {
+            "name": "Terms",
+            "type": "url",
+            "value": "/policies/terms",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "feature",
+      "size": "1024x1024",
+      "use": "home + product: section 'feature' (feature_split) prop image",
+      "alt": "Pressing the trigger: a fine mist from the glass spray bottle",
+      "prompt": "Close-up of a hand pressing the aluminium trigger of a clear unlabelled glass spray bottle, a fine mist catching window light above a pale stone counter, no face visible"
+    },
+    {
+      "key": "before-mirror",
+      "size": "1024x1024",
+      "use": "home + product: section 'results' (before_after) pairs[0].before",
+      "alt": "Bathroom mirror before: water spots, smudges and a dull haze",
+      "prompt": "A small round bathroom mirror covered in water spots, smudges and a dull haze, on a warm white tiled wall, flat even daylight, straight-on view"
+    },
+    {
+      "key": "after-mirror",
+      "size": "1024x1024",
+      "use": "home + product: section 'results' (before_after) pairs[0].after",
+      "alt": "The same mirror after a single pass: clean, no streaks",
+      "prompt": "The same small round bathroom mirror perfectly clean and streak-free, crisp reflection of a soft-lit room, on a warm white tiled wall, flat even daylight, straight-on view"
+    },
+    {
+      "key": "before-hob",
+      "size": "1024x1024",
+      "use": "home + product: section 'results' (before_after) pairs[1].before",
+      "alt": "Glass hob before: greasy fingerprints, dried splashes and a dull film",
+      "prompt": "A black glass hob surface with greasy fingerprints, dried splashes and a dull film, flat even daylight, top-down view"
+    },
+    {
+      "key": "after-hob",
+      "size": "1024x1024",
+      "use": "home + product: section 'results' (before_after) pairs[1].after",
+      "alt": "The same hob after a single pass: clean and glossy",
+      "prompt": "The same black glass hob surface wiped clean and glossy with no marks, a soft window reflection, flat even daylight, top-down view"
+    },
+    {
+      "key": "step-fill",
+      "size": "1536x1024",
+      "use": "home + product: section 'how-it-works' steps[0].image",
+      "alt": "Filling a glass spray bottle at the kitchen tap",
+      "prompt": "A clear unlabelled glass spray bottle being filled from a kitchen tap, water flowing in, light oak counter, soft daylight, close-up, no face visible"
+    },
+    {
+      "key": "step-drop",
+      "size": "1536x1024",
+      "use": "home + product: section 'how-it-works' steps[1].image",
+      "alt": "Dropping a tablet into a bottle of water",
+      "prompt": "Fingers dropping a round white tablet into the neck of a water-filled clear glass spray bottle, soft daylight, close-up, no face visible"
+    },
+    {
+      "key": "step-spray",
+      "size": "1536x1024",
+      "use": "home + product: section 'how-it-works' steps[2].image",
+      "alt": "Wiping down a stone counter, the spray bottle close by",
+      "prompt": "A hand wiping a gleaming pale stone kitchen counter with a deep violet cloth, a clear glass spray bottle standing nearby, soft daylight, no face visible"
+    },
+    {
+      "key": "ingredients",
+      "size": "1024x1024",
+      "use": "home + product: section 'inside' (ingredients) prop image",
+      "alt": "One tablet among its ingredients: white powder, citrus, a sprig of cedar and a fig",
+      "prompt": "Still life of the tablet's ingredients in small white ceramic dishes on a pale lilac surface: white powder, citrus slices, a sprig of cedar and a halved fig, one white tablet in the centre, top-down, soft daylight"
+    },
+    {
+      "key": "story",
+      "size": "1536x1024",
+      "use": "page 'our-story': the image at the top of its content (an <img> before the first paragraph)",
+      "alt": "Our workshop: kraft boxes, paper tablet sleeves and glass bottles on open shelves",
+      "prompt": "A bright small workshop with light wood tables, plain kraft boxes and paper tablet sleeves stacked neatly, glass bottles on open shelves, soft window light, no people"
+    }
+  ],
+  "section_content": {
+    "_how": "Props to merge into the theme's templates by section id after import (the template's other props stay). An image value {\"$image\": key} is the URL of home_images[key] once generated. Apply the same props to templates 'home' and 'product' (the hero product uses product.json; every other product uses product.simple.json).",
+    "templates": [
+      "home",
+      "product"
+    ],
+    "sections": {
+      "hero": {
+        "eyebrow": "Plant-based · Just add water",
+        "claim": "Six bottles of multi-surface spray in one paper sleeve. Drop a tablet into tap water and clean the whole kitchen.",
+        "points": [
+          {
+            "icon": "truck",
+            "text": "Free US shipping over $40"
+          },
+          {
+            "icon": "leaf",
+            "text": "No plastic bottles"
+          },
+          {
+            "icon": "return",
+            "text": "30-day returns"
+          }
+        ],
+        "upgrade_heading": "Start with the kit",
+        "upgrade_text": "Two glass bottles and twelve tablets, boxed.",
+        "details": [
+          {
+            "title": "How to use",
+            "body": "Fill a glass spray bottle with 500 ml of lukewarm tap water.\nDrop in one tablet and wait ten minutes.\nSpray and wipe. No rinsing on most surfaces."
+          },
+          {
+            "title": "Shipping and returns",
+            "body": "Free US shipping over $40, otherwise $5. Canada from $9.\nTry it for 30 days; if it isn't for you, we'll refund it."
+          }
+        ]
+      },
+      "benefits": {
+        "eyebrow": "Why it works",
+        "heading": "Less to carry, nothing to throw away",
+        "layout": "numbers",
+        "items": [
+          {
+            "icon": "weight",
+            "value": "4 g",
+            "title": "One tablet",
+            "text": "Replaces a full bottle of spray, so a year of cleaning fits in a drawer."
+          },
+          {
+            "icon": "leaf",
+            "value": "0",
+            "title": "Plastic bottles",
+            "text": "Glass bottles that last for years, and refills in compostable paper."
+          },
+          {
+            "icon": "clock",
+            "value": "10 min",
+            "title": "To dissolve",
+            "text": "Drop it in, put the kettle on, and it's ready when you are."
+          }
+        ]
+      },
+      "statement": {
+        "eyebrow": "Our idea",
+        "statement": "Most of a cleaning spray is water. So we stopped shipping it.",
+        "text": "Your tap does the heavy lifting. We send the part that cleans.",
+        "cta_label": "Shop the tablets",
+        "tone": "brand"
+      },
+      "feature": {
+        "eyebrow": "Designed in detail",
+        "heading": "A mist, not a puddle",
+        "text": "Our recycled-aluminium trigger sprays a fine, even mist, so one bottle covers more counter and nothing drips down the cupboard doors.",
+        "points": [
+          {
+            "text": "Thick glass that survives the sink"
+          },
+          {
+            "text": "A trigger you can take apart and rinse"
+          },
+          {
+            "text": "Fits under the tap and in the door of the cupboard"
+          }
+        ],
+        "cta_label": "Add a bottle",
+        "cta_href": "/products/glass-spray-bottle",
+        "image": {
+          "$image": "feature"
+        },
+        "image_side": "right"
+      },
+      "results": {
+        "eyebrow": "Results",
+        "heading": "One spray, one wipe",
+        "intro": "Photographed before and after a single pass with Everyday Cleaning Tablets.",
+        "pairs": [
+          {
+            "before": {
+              "$image": "before-mirror"
+            },
+            "after": {
+              "$image": "after-mirror"
+            },
+            "before_label": "Before",
+            "after_label": "After",
+            "caption": "Bathroom mirror"
+          },
+          {
+            "before": {
+              "$image": "before-hob"
+            },
+            "after": {
+              "$image": "after-hob"
+            },
+            "before_label": "Before",
+            "after_label": "After",
+            "caption": "Glass hob"
+          }
+        ],
+        "note": "Demo store: illustrative images."
+      },
+      "how-it-works": {
+        "eyebrow": "How it works",
+        "heading": "Fill, drop, spray",
+        "intro": "Pick one-time or a refill plan; you can pause, change or cancel a plan from your account.",
+        "steps": [
+          {
+            "title": "Fill",
+            "text": "500 ml of lukewarm tap water in a glass bottle.",
+            "image": {
+              "$image": "step-fill"
+            }
+          },
+          {
+            "title": "Drop",
+            "text": "One tablet. Leave the cap off for ten minutes.",
+            "image": {
+              "$image": "step-drop"
+            }
+          },
+          {
+            "title": "Spray",
+            "text": "Counters, tiles, sealed wood, glass hobs. Wipe and you're done.",
+            "image": {
+              "$image": "step-spray"
+            }
+          }
+        ],
+        "cta_label": "Get started"
+      },
+      "inside": {
+        "eyebrow": "What's inside",
+        "heading": "Four ingredients you can pronounce",
+        "image": {
+          "$image": "ingredients"
+        },
+        "items": [
+          {
+            "name": "Coco glucoside",
+            "amount": "Cleaner",
+            "text": "A mild plant-based cleaner made from coconut and corn sugar."
+          },
+          {
+            "name": "Citric acid",
+            "amount": "Descaler",
+            "text": "Lifts water spots and light limescale."
+          },
+          {
+            "name": "Sodium bicarbonate",
+            "amount": "Fizz",
+            "text": "Helps the tablet dissolve quickly and evenly."
+          },
+          {
+            "name": "Fig & cedar oils",
+            "amount": "Scent",
+            "text": "Essential oils only. No synthetic fragrance."
+          }
+        ]
+      },
+      "comparison": {
+        "eyebrow": "Compare",
+        "heading": "Rillmere vs. the usual way",
+        "alt_1_label": "Bottled spray",
+        "alt_2_label": "Vinegar & water",
+        "rows": [
+          {
+            "feature": "No plastic bottle per refill",
+            "ours": "yes",
+            "alt_1": "no",
+            "alt_2": "yes"
+          },
+          {
+            "feature": "Weight shipped per bottle",
+            "ours": "4 g",
+            "alt_1": "About 550 g",
+            "alt_2": "n/a"
+          },
+          {
+            "feature": "Safe on sealed wood",
+            "ours": "yes",
+            "alt_1": "yes",
+            "alt_2": "no"
+          },
+          {
+            "feature": "Leaves no salad smell",
+            "ours": "yes",
+            "alt_1": "yes",
+            "alt_2": "no"
+          },
+          {
+            "feature": "Cost per 500 ml",
+            "ours": "From $2.50",
+            "alt_1": "About $4",
+            "alt_2": "About $1"
+          }
+        ]
+      },
+      "quotes": {
+        "eyebrow": "Customers",
+        "heading": "In their words",
+        "quotes": [
+          {
+            "quote": "I didn't expect a tablet to cut through the grease on our hob. It does, and the kitchen smells like a cedar forest instead of a lab.",
+            "name": "Marisol T.",
+            "detail": "Subscriber since 2025"
+          },
+          {
+            "quote": "The bottle is the nicest thing on our counter now. The refills come in a sleeve that fits through the letterbox.",
+            "name": "Dev P.",
+            "detail": "Starter Kit"
+          },
+          {
+            "quote": "We have two toddlers and a dog. I like knowing exactly what's in the spray.",
+            "name": "Hannah K.",
+            "detail": "Every 2 months plan"
+          }
+        ]
+      },
+      "guarantee": {
+        "badge": "30",
+        "badge_label": "days",
+        "heading": "Try it for a month",
+        "text": "If Rillmere isn't for you, tell us within 30 days and we'll refund your order. Keep the tablets.",
+        "link_label": "Read our returns policy",
+        "link_href": "/policies/refund",
+        "tone": "brand"
+      },
+      "press": {
+        "heading": "As featured in",
+        "quote": "The rare low-waste swap that is actually easier than the thing it replaces.",
+        "quote_source": "Countertop Quarterly (fictional)",
+        "logos": [
+          {
+            "name": "Countertop Quarterly"
+          },
+          {
+            "name": "The Rinse Report"
+          },
+          {
+            "name": "Small Space Weekly"
+          },
+          {
+            "name": "Northwest Home Notes"
+          }
+        ]
+      },
+      "faq": {
+        "heading": "Common questions",
+        "items": [
+          {
+            "question": "How long does one bottle last?",
+            "answer": "About two to three weeks of daily kitchen cleaning. A pack of six lasts most homes three months or more."
+          },
+          {
+            "question": "Can I use my own spray bottle?",
+            "answer": "Yes. Any clean 500 ml bottle works. Glass keeps the essential oils fresh for longer."
+          },
+          {
+            "question": "Is it safe on stone and wood?",
+            "answer": "Everyday Tablets are fine on sealed wood and most counters. Test a hidden spot first on natural stone, and don't use Bathroom Tablets on marble."
+          },
+          {
+            "question": "Can I pause or change my plan?",
+            "answer": "Yes. Sign in to your account to pause, resume or cancel your plan."
+          },
+          {
+            "question": "Where do you ship?",
+            "answer": "Across the United States and Canada. US orders over $40 ship free."
+          }
+        ]
+      }
+    }
+  },
+  "theme_settings_notes": "1. Make 'everyday-cleaning-tablets' the store's first product in Swell's featured order (the home page uses product: \"first\" for the hero, its add-ons and up-sells, what's inside, reviews and the sticky bar). 2. Products with theme_template \"simple\" use the theme's product.simple.json (buy box, related, bar); the hero product uses product.json. 3. Merge section_content.sections into the 'home' and 'product' templates by section id; {\"$image\": key} = the generated home_images URL. 4. Theme settings brand: announcement text 'Free US shipping over $40'; logo none (the store name shows); social none. 5. Page 'contact' uses template page.contact (the theme's): fill section 'contact' address with the store address and hours 'Mon–Fri, 9–5 Pacific'. 6. The 'our-story' page's image: home_images key 'story', as an <img> before its first paragraph. 7. No reviews app is installed, so the Reviews section stays hidden; customer quotes are invented for the demo. 8. Leave the footer newsletter on (group 'footer')."
+}

@@ -1,0 +1,28 @@
+{
+  "$format": 1,
+  "landing": {
+    "$label": "Landing page",
+    "$notes": {
+      "buy_once": "Sticky buy bar: second button that buys once instead of subscribing",
+      "comparison_caption": "Note under a comparison table ({store} is filled in)",
+      "yes": "A tick in a comparison table (screen readers)",
+      "no": "A cross in a comparison table (screen readers)",
+      "step": "Before a step's title in How it works (screen readers; {number} is filled in)",
+      "description": "Tab with the product's own description in the buy box",
+      "tiers": "Heading over a product's quantity prices in the buy box",
+      "tier_from": "A quantity tier with no upper limit ({min} is filled in)",
+      "tier_range": "A quantity tier ({min} and {max} are filled in)",
+      "tier_each": "A tier's price per unit ({price} is filled in)"
+    },
+    "buy_once": "Buy once",
+    "comparison_caption": "Comparison by {store}",
+    "yes": "Yes",
+    "no": "No",
+    "step": "Step {number}",
+    "description": "Description",
+    "tiers": "Buy more, pay less",
+    "tier_from": "{min} or more",
+    "tier_range": "{min}–{max}",
+    "tier_each": "{price} each"
+  }
+}

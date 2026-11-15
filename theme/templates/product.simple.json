@@ -1,0 +1,48 @@
+{
+  "title": "Product: accessory",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "product_hero",
+      "props": {
+        "product": "current",
+        "description": "tab",
+        "details": [],
+        "points": [],
+        "addons": {
+          "from": "cross_sells",
+          "limit": 2
+        },
+        "upsells": {
+          "from": "up_sells",
+          "limit": 2
+        },
+        "upgrade_heading": "Pairs with",
+        "height": "content"
+      }
+    },
+    {
+      "id": "related",
+      "type": "product_grid",
+      "props": {
+        "heading": "You may also like",
+        "link_label": "Shop all",
+        "link_href": "/products",
+        "columns": "3",
+        "products": {
+          "from": "related",
+          "limit": 3
+        }
+      }
+    },
+    {
+      "id": "buy-bar",
+      "type": "sticky_buy",
+      "props": {
+        "product": "current",
+        "show_plans": "show",
+        "tone": "page"
+      }
+    }
+  ]
+}

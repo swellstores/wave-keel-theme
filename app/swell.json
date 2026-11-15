@@ -1,0 +1,35 @@
+{
+  "id": "keel",
+  "name": "Keel",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A theme for brands with one hero product or a few",
+  "full_description": "A theme for brands with one hero product or a few: a long landing page with the buy box up top, a sticky buy bar, subscriptions first, comparisons, reviews and answers.",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "single_product"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "features": [
+        "subscriptions",
+        "sticky_buy",
+        "comparison",
+        "ingredients"
+      ],
+      "catalog_sizes": [
+        "one",
+        "few"
+      ],
+      "best_for": "Brands built around one hero product or a small range",
+      "demo_url": "https://rillmere-demo--safduzeh.swell.store/__demo"
+    }
+  }
+}
