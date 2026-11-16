@@ -1,4 +1,4 @@
-Keel is a theme for brands built around one hero product or a small range. Your home page is the product's own landing page: the buy box on the first screen, then the story, proof and answers below it. It is bold and bright, with your brand colour in full-width bands that alternate with white.
+Keel is a theme for brands built around one hero product or a small range. Your home page is the product's own landing page: the buy box on the first screen, then the story, proof and answers below it. It is bold and bright, with your brand color in full-width bands that alternate with white.
 
 **The buy box comes first.** The hero puts the product's photos beside options, purchase options with Swell's own savings and delivery wording, a "Buy more, pay less" table when the product has quantity prices, bundle contents, your promises and folding tabs for the details. On phones the photos swipe. A new store's home picks up its first product on its own, so it works from day one.
 
@@ -8,9 +8,9 @@ Keel is a theme for brands built around one hero product or a small range. Your 
 
 **More in every order.** The product's cross-sells are add-on checkboxes in the buy box, added in the same click. Its up-sells fill an "Upgrade your kit" card with one-click add, and the cart suggests the rest.
 
-**A landing page with answers.** Benefits, a brand statement, numbered how-it-works steps, what's inside (your ingredients or specs, plus the product's own attributes), a comparison against the usual alternatives labelled as your store's own, before-and-after pairs, customer quotes, a guarantee band, press logos and FAQs. Reorder, hide or repeat any of them.
+**A landing page with answers.** Benefits, a brand statement, numbered how-it-works steps, what's inside (your ingredients or specs, plus the product's own attributes), a comparison against the usual alternatives labeled as your store's own, before-and-after pairs, customer quotes, a guarantee band, press logos and FAQs. Reorder, hide or repeat any of them.
 
-**Your colour, your words.** Your brand colour replaces the theme's ultraviolet across the store, and each section can take its own band colours. Click any section to edit it, or ask Wave's AI agent to restyle the store or add a section. Collection, search, account and blog pages follow the same look.
+**Your color, your words.** Your brand color replaces the theme's ultraviolet across the store, and each section can take its own band colors. Click any section to edit it, or ask Wave's AI agent to restyle the store or add a section. Collection, search, account and blog pages follow the same look.
 
 **Honest by default.** A new store gets plain sample copy, with no invented figures, press or reviews. Text meets contrast guidelines on every background, motion stays off for shoppers who ask for less, and the buy bar keeps its own room so nothing jumps as the page loads.
 
