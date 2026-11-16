@@ -4,7 +4,7 @@
   "theme": "../../theme-single",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
-    "DESCRIPTION.md": "81337a222b79bc1e467b205f7ba4a19368f40a044bce8ecd3048a419e94ed056",
+    "DESCRIPTION.md": "f259a4e25436c23d8503d73c948588c23b0f91b958e82e43e5e283f6aa4c820b",
     "swell.json": "0a0608b4f9e19e290eec099090b5e795da6133f95d7b6447936021212581034b",
     "theme/blocks/collection_card.tsx": "ad37d0f7982a46f931a5ea0cd1cb215a4186e41ac147c1dd4e3e099ab72f94f8",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
@@ -14,7 +14,7 @@
     "theme/blocks/text.tsx": "abe5a36a0d783ebded9c4f55d6570379278e4186549b7b391768643c497dde2d",
     "theme/blocks/upsell_product.tsx": "1d96071803f8a038cbd8928a8f97b0522d834004e7576e672bb1b1d8ae9794f4",
     "theme/config/editor.json": "14b652246b1dfed06e4cd6eaf593b5bd649a1f83f9c645bc86d8e7d65c617ef6",
-    "theme/config/language.json": "86ae273ef2bad5c17cb7077376daed60d2aee8d750a32b25615154902e23973a",
+    "theme/config/language.json": "880e773046c3e45f9fee40e7b2c5f2f0dcf5b1e052517a37c390270acf6d0c94",
     "theme/config/settings.json": "7ffcabb216c1efec1d86577910f756508c451babc5e942714d9b331d69bdf0bc",
     "theme/config/settings_content.json": "e8601c45aade40875bf69f0ad0a2433a5182f31c7aa7ef3cecf1c2a90d30a343",
     "theme/config/version.json": "f5e939e6dc1422375366b71e3257a5d6e51a2ccdcfda84cb466aca70845e714e",
