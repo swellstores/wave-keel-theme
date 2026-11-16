@@ -28,7 +28,7 @@
       "type": "benefits",
       "props": {
         "eyebrow": "Why it works",
-        "heading": "Made to make a difference",
+        "heading": "Why you'll love it",
         "layout": "icons",
         "tone": "page",
         "items": [
@@ -55,8 +55,8 @@
       "type": "brand_statement",
       "props": {
         "eyebrow": "Our idea",
-        "statement": "One thing, made really well.",
-        "text": "We focus on a single product and keep making it better.",
+        "statement": "",
+        "text": "",
         "cta_label": "Shop now",
         "cta_href": "#buy",
         "tone": "brand"
@@ -67,8 +67,8 @@
       "type": "feature_split",
       "props": {
         "eyebrow": "In detail",
-        "heading": "Designed around how you use it",
-        "text": "The small things add up: how it feels, how it works and how long it lasts.",
+        "heading": "Features",
+        "text": "",
         "points": [
           {
             "text": "Easy to use"
@@ -99,8 +99,8 @@
       "id": "how-it-works",
       "type": "how_it_works",
       "props": {
-        "eyebrow": "How it works",
-        "heading": "Simple from the start",
+        "eyebrow": "",
+        "heading": "How it works",
         "tone": "tint",
         "steps": [
           {
