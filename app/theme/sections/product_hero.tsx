@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react';
-import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
+import type { IconName, ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 import { Container, Eyebrow, Heading, Icon, Image, ProductForm, RichText, sectionColours, SellList } from 'ui-kit';
 
 // The landing page's first screen: the product's photos beside its buy box. Everything about the product comes from the
@@ -73,7 +73,7 @@ export const styles = `
 type Props = {
   blocks?: ReactElement[]; // core text blocks, under the buy box
   t: Translate; site?: SiteInfo; product?: ProductData | null; addons?: ProductList | null; upsells?: ProductList | null; eyebrow?: string; claim?: string; description?: string; details?: { title?: string; body?: string }[]; show_quantity?: string;
-  gallery?: string; height?: string; points?: { icon?: string; text?: string }[]; upgrade_heading?: string; upgrade_text?: string;
+  gallery?: string; height?: string; points?: { icon?: IconName; text?: string }[]; upgrade_heading?: string; upgrade_text?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 

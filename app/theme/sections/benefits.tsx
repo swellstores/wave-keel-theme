@@ -1,3 +1,4 @@
+import type { IconName } from 'ui-kit';
 import { Container, Eyebrow, Heading, Icon, sectionColours, Text } from 'ui-kit';
 
 export const schema = {
@@ -24,7 +25,7 @@ export const schema = {
   ],
 } as const;
 
-type Item = { icon?: string; value?: string; title?: string; text?: string };
+type Item = { icon?: IconName; value?: string; title?: string; text?: string };
 type Props = { eyebrow?: string; heading?: string; intro?: string; layout?: string; tone?: string; items?: Item[]; background_colour?: string; text_colour?: string; accent_colour?: string };
 
 // The merchant's own claims, two to four across. icons: each under an icon in a soft brand-color circle. numbers: each

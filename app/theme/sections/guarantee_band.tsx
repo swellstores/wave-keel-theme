@@ -1,3 +1,4 @@
+import type { IconName } from 'ui-kit';
 import { Button, Container, Heading, Icon, sectionColours } from 'ui-kit';
 
 export const schema = {
@@ -17,7 +18,7 @@ export const schema = {
 } as const;
 
 type Props = {
-  badge?: string; badge_label?: string; icon?: string; heading?: string; text?: string; link_label?: string; link_href?: string; tone?: string;
+  badge?: string; badge_label?: string; icon?: IconName; heading?: string; text?: string; link_label?: string; link_href?: string; tone?: string;
   background_colour?: string; text_colour?: string;
 };
 
