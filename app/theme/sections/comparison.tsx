@@ -21,9 +21,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -52,7 +52,7 @@ function Cell({ value, ours, t }: { value?: string; ours: boolean; t: Translate 
 
 // The merchant's own comparison: their product against one or two alternatives, row by row. Every claim is the
 // merchant's, and the table says so under it ("Comparison by <store>", Store text). The merchant's column is
-// highlighted in the brand colour and named after the store unless they name it. A real table (column and row headers),
+// highlighted in the brand color and named after the store unless they name it. A real table (column and row headers),
 // sized to fit a phone with three columns; a narrower screen scrolls it sideways rather than squeezing it. Nothing
 // until the merchant writes a row.
 export default function Comparison({ t, site, eyebrow, heading, intro, ours_label, alt_1_label, alt_2_label, rows = [], tone = 'page', ...colours }: Props) {

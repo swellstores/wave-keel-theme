@@ -11,8 +11,8 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label' },
     { id: 'link_href', type: 'url', label: 'Link, e.g. your refund policy' },
     { id: 'tone', type: 'select', label: 'Background', options: ['brand', 'tint', 'page'], default: 'brand' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
@@ -21,7 +21,7 @@ type Props = {
   background_colour?: string; text_colour?: string;
 };
 
-// One promise the merchant makes (a trial, a guarantee, free returns) in a full-width field of the brand colour: a round
+// One promise the merchant makes (a trial, a guarantee, free returns) in a full-width field of the brand color: a round
 // badge with their figure and word (or an icon), the promise, its details and a link to the terms the merchant names (a
 // policy page exists only when the store has that policy's text). It is the merchant's promise in their words; nothing
 // shows until they write it.

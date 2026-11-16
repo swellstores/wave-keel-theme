@@ -19,9 +19,9 @@ export const schema = {
     },
     { id: 'cta_label', type: 'text', label: 'Button label' },
     { id: 'cta_href', type: 'url', label: 'Button link', default: '#buy' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -31,7 +31,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// The merchant's steps in order, as a numbered list: each a card with its big step number (01, 02…) in the brand colour,
+// The merchant's steps in order, as a numbered list: each a card with its big step number (01, 02…) in the brand color,
 // an optional photo, a title and a line; a button under them (to the buy box by default). The drawn number is hidden
 // from screen readers, which hear "Step 1: <title>" (Store text) instead. Nothing until the merchant writes a step.
 export default function HowItWorks({ t, eyebrow, heading, intro, tone = 'tint', steps = [], cta_label, cta_href, ...colours }: Props) {

@@ -17,9 +17,9 @@ export const schema = {
     { id: 'image_side', type: 'select', label: 'Photo side', options: ['right', 'left'], default: 'right' },
     { id: 'art', type: 'select', label: 'Without a photo: the theme\'s artwork', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -28,7 +28,7 @@ type Props = {
   image_side?: string; art?: string; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// A photo beside the merchant's heading, text and a checklist of short points (each ticked in the brand colour), with a
+// A photo beside the merchant's heading, text and a checklist of short points (each ticked in the brand color), with a
 // button (to the buy box by default). Stacked on a phone, the photo first: the photo leads in the markup, and a
 // right-hand photo is placed by the grid's direction (each side set back to left-to-right inside). Use several with the
 // photo on alternating sides for a long landing page. Without a photo the theme's artwork fills its place (unless

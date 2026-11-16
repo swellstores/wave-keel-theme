@@ -16,12 +16,12 @@ export const schema = {
     { id: 'quote', type: 'textarea', label: 'Quote from the press' },
     { id: 'quote_source', type: 'text', label: 'Who said it' },
     { id: 'logo_colour', type: 'select', label: 'Logos', options: ['muted', 'original'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
-// Muted logos are grey and a little faded; one in a link takes its own colours back on hover and keyboard focus.
+// Muted logos are gray and a little faded; one in a link takes its own colors back on hover and keyboard focus.
 export const styles = `
 & .kp-logo--muted { filter: grayscale(1); opacity: .7; }
 & a:focus-visible .kp-logo--muted { filter: none; opacity: 1; }
@@ -36,8 +36,8 @@ export const styles = `
 type Logo = { image?: { url: string; alt?: string }; name?: string; href?: string };
 type Props = { heading?: string; logos?: Logo[]; quote?: string; quote_source?: string; logo_colour?: string; background_colour?: string; text_colour?: string };
 
-// The merchant's press mentions: an optional quote with its source, then a row of logo uploads (grey and quiet by
-// default, in their own colours if chosen), each linking to its article when there is one. A logo without an image shows
+// The merchant's press mentions: an optional quote with its source, then a row of logo uploads (gray and quiet by
+// default, in their own colors if chosen), each linking to its article when there is one. A logo without an image shows
 // its name in type. Nothing until the merchant adds a logo or a quote.
 export default function PressLogos({ heading, logos = [], quote, quote_source, logo_colour = 'muted', ...colours }: Props) {
   const shown = logos.filter((l) => l && (l.image || l.name));

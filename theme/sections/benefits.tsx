@@ -18,18 +18,18 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
 type Item = { icon?: string; value?: string; title?: string; text?: string };
 type Props = { eyebrow?: string; heading?: string; intro?: string; layout?: string; tone?: string; items?: Item[]; background_colour?: string; text_colour?: string; accent_colour?: string };
 
-// The merchant's own claims, two to four across. icons: each under an icon in a soft brand-colour circle. numbers: each
-// under its big figure in the brand colour (the merchant's own figures; none is made up). tone brand paints the band in
-// the brand colour with light words, tint in the muted band colour. Nothing until the merchant writes a benefit.
+// The merchant's own claims, two to four across. icons: each under an icon in a soft brand-color circle. numbers: each
+// under its big figure in the brand color (the merchant's own figures; none is made up). tone brand paints the band in
+// the brand color with light words, tint in the muted band color. Nothing until the merchant writes a benefit.
 export default function Benefits({ eyebrow, heading, intro, layout = 'icons', tone = 'page', items = [], ...colours }: Props) {
   const shown = items.filter((it) => it && (it.title || it.text || it.value));
   if (!shown.length) return null;

@@ -35,15 +35,15 @@ export const schema = {
     { id: 'upsells', type: 'product_list', label: 'Upgrade card: the product\'s up-sells', max: 3, default: { from: 'up_sells', limit: 2 } },
     { id: 'upgrade_heading', type: 'text', label: 'Upgrade card: heading', default: 'Upgrade your kit' },
     { id: 'upgrade_text', type: 'text', label: 'Upgrade card: line' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
   blocks: { types: ['text'], max: 4 },
 } as const;
 
 // The gallery's two layouts, the thumbnails' states and the buy box's quantity tiers (section styles: scoped to this
-// section, colours by token). Wide: one large photo (the rest are the thumbnails'); up to 900 px: every photo in a
+// section, colors by token). Wide: one large photo (the rest are the thumbnails'); up to 900 px: every photo in a
 // strip that scrolls sideways and snaps, a little of the next one showing, the thumbnails hidden.
 export const styles = `
 & .kh-slides { display: grid; margin: 0; padding: 0; list-style: none; }

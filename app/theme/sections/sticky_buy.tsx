@@ -10,7 +10,7 @@ export const schema = {
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
     { id: 'show_plans', type: 'select', label: 'Subscription plans as pills', options: ['show', 'hide'], default: 'show' },
-    { id: 'tone', type: 'select', label: 'Colour', options: ['page', 'brand', 'ink'], default: 'page' },
+    { id: 'tone', type: 'select', label: 'Color', options: ['page', 'brand', 'ink'], default: 'page' },
   ],
 } as const;
 
@@ -52,7 +52,7 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
   const onlyPlans = plans.length > 0 && !purchase.standard;
   const price = onlyPlans ? plans[0].price : current?.price ?? item.price;
   const compare = onlyPlans ? null : current ? current.compare_at : item.compare_at;
-  // the bar's colours: the page's, the brand colour's (light words) or the ink's (the page colour on dark)
+  // the bar's colors: the page's, the brand color's (light words) or the ink's (the page color on dark)
   const brand = tone === 'brand';
   const ink = tone === 'ink';
   const bg = brand ? 'var(--uk-color-accent-strong)' : ink ? 'var(--uk-color-ink)' : 'var(--uk-color-bg)';
@@ -123,7 +123,7 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
   // Two siblings, not one wrapper: the room the bar keeps at the end of the content, and the bar. A wrapper would be what
   // the lively motion moves (main>[data-section]>*), and a moved (transformed) element would hold the fixed bar inside it.
   // One row: the product left, the button right; the plan pills (when shown) on a second row, scrolling sideways
-  // when they don't fit. The bar's colours go in --bar-* here and become the ui-kit tokens one level in, so a token
+  // when they don't fit. The bar's colors go in --bar-* here and become the ui-kit tokens one level in, so a token
   // never reads itself (the ink tone paints the ink as the ground).
   const row = (
     <div style={{ display: 'grid', gap: 'var(--uk-space-2)', width: '100%', maxWidth: 'var(--uk-container-wide)', margin: '0 auto', padding: '10px clamp(16px, 4vw, var(--uk-gutter))', '--uk-color-bg': 'var(--bar-bg)', '--uk-color-ink': 'var(--bar-fg)', '--uk-color-heading': 'var(--bar-fg)', '--uk-color-text-muted': 'var(--bar-muted)', '--uk-color-outline': 'var(--bar-muted)', '--uk-color-line': 'var(--bar-muted)', '--uk-color-accent': 'var(--bar-fill)', '--uk-color-on-accent': 'var(--bar-label)' }}>

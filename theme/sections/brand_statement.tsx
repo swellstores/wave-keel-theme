@@ -10,8 +10,8 @@ export const schema = {
     { id: 'cta_href', type: 'url', label: 'Button link', default: '#buy' },
     { id: 'image', type: 'image', label: 'Photo beside it' },
     { id: 'tone', type: 'select', label: 'Background', options: ['brand', 'ink', 'tint', 'page'], default: 'brand' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
   ],
 } as const;
 
@@ -20,8 +20,8 @@ type Props = {
   background_colour?: string; text_colour?: string;
 };
 
-// One big sentence in a full-width colour field, with an optional line, button and photo beside it: the theme's
-// alternating colour fields. tone brand (default) is the brand colour with light words; ink the same light-on-dark band
+// One big sentence in a full-width color field, with an optional line, button and photo beside it: the theme's
+// alternating color fields. tone brand (default) is the brand color with light words; ink the same light-on-dark band
 // on the theme's ink; tint and page are light. The merchant's words; nothing until they write the statement.
 export default function BrandStatement({ eyebrow, statement, text, cta_label, cta_href, image, tone = 'brand', ...colours }: Props) {
   if (!statement) return null;
