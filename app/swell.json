@@ -2,7 +2,7 @@
   "id": "keel",
   "name": "Keel",
   "type": "theme",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A theme for brands with one hero product or a few",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
@@ -30,7 +30,7 @@
         "few"
       ],
       "best_for": "Brands built around one hero product or a small range",
-      "demo_url": "https://rillmere-demo--safduzeh.swell.store/__demo"
+      "demo_url": "https://rillmere-demo--safduzeh--preview.swell.store/__demo"
     }
   }
 }
