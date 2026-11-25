@@ -839,298 +839,515 @@
       "prompt": "A bright small workshop with light wood tables, plain kraft boxes and paper tablet sleeves stacked neatly, glass bottles on open shelves, soft window light, no people"
     }
   ],
-  "section_content": {
-    "_how": "Props to merge into the theme's templates by section id after import (the template's other props stay). An image value {\"$image\": key} is the URL of home_images[key] once generated. Apply the same props to templates 'home' and 'product' (the hero product uses product.json; every other product uses product.simple.json).",
-    "templates": [
-      "home",
-      "product"
-    ],
-    "sections": {
-      "hero": {
-        "eyebrow": "Plant-based · Just add water",
-        "claim": "Six bottles of multi-surface spray in one paper sleeve. Drop a tablet into tap water and clean the whole kitchen.",
-        "points": [
-          {
-            "icon": "truck",
-            "text": "Free US shipping over $40"
-          },
-          {
-            "icon": "leaf",
-            "text": "No plastic bottles"
-          },
-          {
-            "icon": "return",
-            "text": "30-day returns"
-          }
-        ],
-        "upgrade_heading": "Start with the kit",
-        "upgrade_text": "Two glass bottles and twelve tablets, boxed.",
-        "details": [
-          {
-            "title": "How to use",
-            "body": "Fill a glass spray bottle with 500 ml of lukewarm tap water.\nDrop in one tablet and wait ten minutes.\nSpray and wipe. No rinsing on most surfaces."
-          },
-          {
-            "title": "Shipping and returns",
-            "body": "Free US shipping over $40, otherwise $5. Canada from $9.\nTry it for 30 days; if it isn't for you, we'll refund it."
-          }
-        ]
-      },
-      "benefits": {
-        "eyebrow": "Why it works",
-        "heading": "Less to carry, nothing to throw away",
-        "layout": "numbers",
-        "items": [
-          {
-            "icon": "weight",
-            "value": "4 g",
-            "title": "One tablet",
-            "text": "Replaces a full bottle of spray, so a year of cleaning fits in a drawer."
-          },
-          {
-            "icon": "leaf",
-            "value": "0",
-            "title": "Plastic bottles",
-            "text": "Glass bottles that last for years, and refills in compostable paper."
-          },
-          {
-            "icon": "clock",
-            "value": "10 min",
-            "title": "To dissolve",
-            "text": "Drop it in, put the kettle on, and it's ready when you are."
-          }
-        ]
-      },
-      "statement": {
-        "eyebrow": "Our idea",
-        "statement": "Most of a cleaning spray is water. So we stopped shipping it.",
-        "text": "Your tap does the heavy lifting. We send the part that cleans.",
-        "cta_label": "Shop the tablets",
-        "tone": "brand"
-      },
-      "feature": {
-        "eyebrow": "Designed in detail",
-        "heading": "A mist, not a puddle",
-        "text": "Our recycled-aluminium trigger sprays a fine, even mist, so one bottle covers more counter and nothing drips down the cupboard doors.",
-        "points": [
-          {
-            "text": "Thick glass that survives the sink"
-          },
-          {
-            "text": "A trigger you can take apart and rinse"
-          },
-          {
-            "text": "Fits under the tap and in the door of the cupboard"
-          }
-        ],
-        "cta_label": "Add a bottle",
-        "cta_href": "/products/glass-spray-bottle",
-        "image": {
-          "$image": "feature"
+  "section_content": [
+    {
+      "_how": "Props to merge into the theme's templates by section id after import (the template's other props stay). An image value {\"$image\": key} is the URL of home_images[key] once generated. Apply the same props to templates 'home' and 'product' (the hero product uses product.json; every other product uses product.simple.json).",
+      "templates": [
+        "home",
+        "product"
+      ],
+      "sections": {
+        "benefits": {
+          "eyebrow": "Why it works",
+          "heading": "Less to carry, nothing to throw away",
+          "layout": "numbers",
+          "items": [
+            {
+              "icon": "weight",
+              "value": "4 g",
+              "title": "One tablet",
+              "text": "Replaces a full bottle of spray, so a year of cleaning fits in a drawer."
+            },
+            {
+              "icon": "leaf",
+              "value": "0",
+              "title": "Plastic bottles",
+              "text": "Glass bottles that last for years, and refills in compostable paper."
+            },
+            {
+              "icon": "clock",
+              "value": "10 min",
+              "title": "To dissolve",
+              "text": "Drop it in, put the kettle on, and it's ready when you are."
+            }
+          ]
         },
-        "image_side": "right"
-      },
-      "results": {
-        "eyebrow": "Results",
-        "heading": "One spray, one wipe",
-        "intro": "Photographed before and after a single pass with Everyday Cleaning Tablets.",
-        "pairs": [
-          {
-            "before": {
-              "$image": "before-mirror"
-            },
-            "after": {
-              "$image": "after-mirror"
-            },
-            "before_label": "Before",
-            "after_label": "After",
-            "caption": "Bathroom mirror"
-          },
-          {
-            "before": {
-              "$image": "before-hob"
-            },
-            "after": {
-              "$image": "after-hob"
-            },
-            "before_label": "Before",
-            "after_label": "After",
-            "caption": "Glass hob"
-          }
-        ],
-        "note": "Demo store: illustrative images."
-      },
-      "how-it-works": {
-        "eyebrow": "How it works",
-        "heading": "Fill, drop, spray",
-        "intro": "Pick one-time or a refill plan; you can pause, change or cancel a plan from your account.",
-        "steps": [
-          {
-            "title": "Fill",
-            "text": "500 ml of lukewarm tap water in a glass bottle.",
-            "image": {
-              "$image": "step-fill"
-            }
-          },
-          {
-            "title": "Drop",
-            "text": "One tablet. Leave the cap off for ten minutes.",
-            "image": {
-              "$image": "step-drop"
-            }
-          },
-          {
-            "title": "Spray",
-            "text": "Counters, tiles, sealed wood, glass hobs. Wipe and you're done.",
-            "image": {
-              "$image": "step-spray"
-            }
-          }
-        ],
-        "cta_label": "Get started"
-      },
-      "inside": {
-        "eyebrow": "What's inside",
-        "heading": "Four ingredients you can pronounce",
-        "image": {
-          "$image": "ingredients"
+        "statement": {
+          "eyebrow": "Our idea",
+          "statement": "Most of a cleaning spray is water. So we stopped shipping it.",
+          "text": "Your tap does the heavy lifting. We send the part that cleans.",
+          "cta_label": "Shop the tablets",
+          "tone": "brand"
         },
-        "items": [
-          {
-            "name": "Coco glucoside",
-            "amount": "Cleaner",
-            "text": "A mild plant-based cleaner made from coconut and corn sugar."
+        "feature": {
+          "eyebrow": "Designed in detail",
+          "heading": "A mist, not a puddle",
+          "text": "Our recycled-aluminium trigger sprays a fine, even mist, so one bottle covers more counter and nothing drips down the cupboard doors.",
+          "points": [
+            {
+              "text": "Thick glass that survives the sink"
+            },
+            {
+              "text": "A trigger you can take apart and rinse"
+            },
+            {
+              "text": "Fits under the tap and in the door of the cupboard"
+            }
+          ],
+          "cta_label": "Add a bottle",
+          "cta_href": "/products/glass-spray-bottle",
+          "image": {
+            "$image": "feature"
           },
-          {
-            "name": "Citric acid",
-            "amount": "Descaler",
-            "text": "Lifts water spots and light limescale."
+          "image_side": "right"
+        },
+        "results": {
+          "eyebrow": "Results",
+          "heading": "One spray, one wipe",
+          "intro": "Photographed before and after a single pass with Everyday Cleaning Tablets.",
+          "pairs": [
+            {
+              "before": {
+                "$image": "before-mirror"
+              },
+              "after": {
+                "$image": "after-mirror"
+              },
+              "before_label": "Before",
+              "after_label": "After",
+              "caption": "Bathroom mirror"
+            },
+            {
+              "before": {
+                "$image": "before-hob"
+              },
+              "after": {
+                "$image": "after-hob"
+              },
+              "before_label": "Before",
+              "after_label": "After",
+              "caption": "Glass hob"
+            }
+          ],
+          "note": "Demo store: illustrative images."
+        },
+        "how-it-works": {
+          "eyebrow": "How it works",
+          "heading": "Fill, drop, spray",
+          "intro": "Pick one-time or a refill plan; you can pause, change or cancel a plan from your account.",
+          "steps": [
+            {
+              "title": "Fill",
+              "text": "500 ml of lukewarm tap water in a glass bottle.",
+              "image": {
+                "$image": "step-fill"
+              }
+            },
+            {
+              "title": "Drop",
+              "text": "One tablet. Leave the cap off for ten minutes.",
+              "image": {
+                "$image": "step-drop"
+              }
+            },
+            {
+              "title": "Spray",
+              "text": "Counters, tiles, sealed wood, glass hobs. Wipe and you're done.",
+              "image": {
+                "$image": "step-spray"
+              }
+            }
+          ],
+          "cta_label": "Get started"
+        },
+        "inside": {
+          "eyebrow": "What's inside",
+          "heading": "Four ingredients you can pronounce",
+          "image": {
+            "$image": "ingredients"
           },
-          {
-            "name": "Sodium bicarbonate",
-            "amount": "Fizz",
-            "text": "Helps the tablet dissolve quickly and evenly."
-          },
-          {
-            "name": "Fig & cedar oils",
-            "amount": "Scent",
-            "text": "Essential oils only. No synthetic fragrance."
-          }
-        ]
+          "items": [
+            {
+              "name": "Coco glucoside",
+              "amount": "Cleaner",
+              "text": "A mild plant-based cleaner made from coconut and corn sugar."
+            },
+            {
+              "name": "Citric acid",
+              "amount": "Descaler",
+              "text": "Lifts water spots and light limescale."
+            },
+            {
+              "name": "Sodium bicarbonate",
+              "amount": "Fizz",
+              "text": "Helps the tablet dissolve quickly and evenly."
+            },
+            {
+              "name": "Fig & cedar oils",
+              "amount": "Scent",
+              "text": "Essential oils only. No synthetic fragrance."
+            }
+          ]
+        },
+        "comparison": {
+          "eyebrow": "Compare",
+          "heading": "Rillmere vs. the usual way",
+          "alt_1_label": "Bottled spray",
+          "alt_2_label": "Vinegar & water",
+          "rows": [
+            {
+              "feature": "No plastic bottle per refill",
+              "ours": "yes",
+              "alt_1": "no",
+              "alt_2": "yes"
+            },
+            {
+              "feature": "Weight shipped per bottle",
+              "ours": "4 g",
+              "alt_1": "About 550 g",
+              "alt_2": "n/a"
+            },
+            {
+              "feature": "Safe on sealed wood",
+              "ours": "yes",
+              "alt_1": "yes",
+              "alt_2": "no"
+            },
+            {
+              "feature": "Leaves no salad smell",
+              "ours": "yes",
+              "alt_1": "yes",
+              "alt_2": "no"
+            },
+            {
+              "feature": "Cost per 500 ml",
+              "ours": "From $2.50",
+              "alt_1": "About $4",
+              "alt_2": "About $1"
+            }
+          ]
+        },
+        "quotes": {
+          "eyebrow": "Customers",
+          "heading": "In their words",
+          "quotes": [
+            {
+              "quote": "I didn't expect a tablet to cut through the grease on our hob. It does, and the kitchen smells like a cedar forest instead of a lab.",
+              "name": "Marisol T.",
+              "detail": "Subscriber since 2025"
+            },
+            {
+              "quote": "The bottle is the nicest thing on our counter now. The refills come in a sleeve that fits through the letterbox.",
+              "name": "Dev P.",
+              "detail": "Starter Kit"
+            },
+            {
+              "quote": "We have two toddlers and a dog. I like knowing exactly what's in the spray.",
+              "name": "Hannah K.",
+              "detail": "Every 2 months plan"
+            }
+          ]
+        },
+        "guarantee": {
+          "badge": "30",
+          "badge_label": "days",
+          "heading": "Try it for a month",
+          "text": "If Rillmere isn't for you, tell us within 30 days and we'll refund your order. Keep the tablets.",
+          "link_label": "Read our returns policy",
+          "link_href": "/policies/refund",
+          "tone": "brand"
+        },
+        "press": {
+          "heading": "As featured in",
+          "quote": "The rare low-waste swap that is actually easier than the thing it replaces.",
+          "quote_source": "Countertop Quarterly (fictional)",
+          "logos": [
+            {
+              "name": "Countertop Quarterly"
+            },
+            {
+              "name": "The Rinse Report"
+            },
+            {
+              "name": "Small Space Weekly"
+            },
+            {
+              "name": "Northwest Home Notes"
+            }
+          ]
+        },
+        "faq": {
+          "heading": "Common questions",
+          "items": [
+            {
+              "question": "How long does one bottle last?",
+              "answer": "About two to three weeks of daily kitchen cleaning. A pack of six lasts most homes three months or more."
+            },
+            {
+              "question": "Can I use my own spray bottle?",
+              "answer": "Yes. Any clean 500 ml bottle works. Glass keeps the essential oils fresh for longer."
+            },
+            {
+              "question": "Is it safe on stone and wood?",
+              "answer": "Everyday Tablets are fine on sealed wood and most counters. Test a hidden spot first on natural stone, and don't use Bathroom Tablets on marble."
+            },
+            {
+              "question": "Can I pause or change my plan?",
+              "answer": "Yes. Sign in to your account to pause, resume or cancel your plan."
+            },
+            {
+              "question": "Where do you ship?",
+              "answer": "Across the United States and Canada. US orders over $40 ship free."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "_blocks": [
+            {
+              "id": "hero_heading",
+              "type": "hero_heading",
+              "props": {
+                "eyebrow": "Plant-based · Just add water",
+                "claim": "Six bottles of multi-surface spray in one paper sleeve. Drop a tablet into tap water and clean the whole kitchen."
+              }
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_plans",
+              "type": "purchase_plans",
+              "props": {}
+            },
+            {
+              "id": "add_ons",
+              "type": "add_ons",
+              "props": {
+                "products": {
+                  "from": "cross_sells",
+                  "product": "first",
+                  "limit": 2
+                }
+              }
+            },
+            {
+              "id": "quantity_box",
+              "type": "quantity_box",
+              "props": {
+                "show": "with quantity prices"
+              }
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "quantity_prices",
+              "type": "quantity_prices",
+              "props": {}
+            },
+            {
+              "id": "bundle_contents",
+              "type": "bundle_contents",
+              "props": {}
+            },
+            {
+              "id": "promise_chips",
+              "type": "promise_chips",
+              "props": {
+                "points": [
+                  {
+                    "icon": "truck",
+                    "text": "Free US shipping over $40"
+                  },
+                  {
+                    "icon": "leaf",
+                    "text": "No plastic bottles"
+                  },
+                  {
+                    "icon": "return",
+                    "text": "30-day returns"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "upgrade_card",
+              "type": "upgrade_card",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "product": "first",
+                  "limit": 2
+                },
+                "heading": "Start with the kit",
+                "text": "Two glass bottles and twelve tablets, boxed."
+              }
+            },
+            {
+              "id": "description_fold",
+              "type": "description_fold",
+              "props": {}
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "How to use",
+                "text": "Fill a glass spray bottle with 500 ml of lukewarm tap water.\nDrop in one tablet and wait ten minutes.\nSpray and wipe. No rinsing on most surfaces.",
+                "open": "closed"
+              }
+            },
+            {
+              "id": "collapsible_row_2",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Shipping and returns",
+                "text": "Free US shipping over $40, otherwise $5. Canada from $9.\nTry it for 30 days; if it isn't for you, we'll refund it.",
+                "open": "closed"
+              }
+            }
+          ]
+        }
       },
-      "comparison": {
-        "eyebrow": "Compare",
-        "heading": "Rillmere vs. the usual way",
-        "alt_1_label": "Bottled spray",
-        "alt_2_label": "Vinegar & water",
-        "rows": [
-          {
-            "feature": "No plastic bottle per refill",
-            "ours": "yes",
-            "alt_1": "no",
-            "alt_2": "yes"
-          },
-          {
-            "feature": "Weight shipped per bottle",
-            "ours": "4 g",
-            "alt_1": "About 550 g",
-            "alt_2": "n/a"
-          },
-          {
-            "feature": "Safe on sealed wood",
-            "ours": "yes",
-            "alt_1": "yes",
-            "alt_2": "no"
-          },
-          {
-            "feature": "Leaves no salad smell",
-            "ours": "yes",
-            "alt_1": "yes",
-            "alt_2": "no"
-          },
-          {
-            "feature": "Cost per 500 ml",
-            "ours": "From $2.50",
-            "alt_1": "About $4",
-            "alt_2": "About $1"
-          }
-        ]
-      },
-      "quotes": {
-        "eyebrow": "Customers",
-        "heading": "In their words",
-        "quotes": [
-          {
-            "quote": "I didn't expect a tablet to cut through the grease on our hob. It does, and the kitchen smells like a cedar forest instead of a lab.",
-            "name": "Marisol T.",
-            "detail": "Subscriber since 2025"
-          },
-          {
-            "quote": "The bottle is the nicest thing on our counter now. The refills come in a sleeve that fits through the letterbox.",
-            "name": "Dev P.",
-            "detail": "Starter Kit"
-          },
-          {
-            "quote": "We have two toddlers and a dog. I like knowing exactly what's in the spray.",
-            "name": "Hannah K.",
-            "detail": "Every 2 months plan"
-          }
-        ]
-      },
-      "guarantee": {
-        "badge": "30",
-        "badge_label": "days",
-        "heading": "Try it for a month",
-        "text": "If Rillmere isn't for you, tell us within 30 days and we'll refund your order. Keep the tablets.",
-        "link_label": "Read our returns policy",
-        "link_href": "/policies/refund",
-        "tone": "brand"
-      },
-      "press": {
-        "heading": "As featured in",
-        "quote": "The rare low-waste swap that is actually easier than the thing it replaces.",
-        "quote_source": "Countertop Quarterly (fictional)",
-        "logos": [
-          {
-            "name": "Countertop Quarterly"
-          },
-          {
-            "name": "The Rinse Report"
-          },
-          {
-            "name": "Small Space Weekly"
-          },
-          {
-            "name": "Northwest Home Notes"
-          }
-        ]
-      },
-      "faq": {
-        "heading": "Common questions",
-        "items": [
-          {
-            "question": "How long does one bottle last?",
-            "answer": "About two to three weeks of daily kitchen cleaning. A pack of six lasts most homes three months or more."
-          },
-          {
-            "question": "Can I use my own spray bottle?",
-            "answer": "Yes. Any clean 500 ml bottle works. Glass keeps the essential oils fresh for longer."
-          },
-          {
-            "question": "Is it safe on stone and wood?",
-            "answer": "Everyday Tablets are fine on sealed wood and most counters. Test a hidden spot first on natural stone, and don't use Bathroom Tablets on marble."
-          },
-          {
-            "question": "Can I pause or change my plan?",
-            "answer": "Yes. Sign in to your account to pause, resume or cancel your plan."
-          },
-          {
-            "question": "Where do you ship?",
-            "answer": "Across the United States and Canada. US orders over $40 ship free."
-          }
-        ]
+      "_how": "The hero's buy box is blocks (2026-11-25): its demo words, promises, upgrade card and tabs replace the template's hero blocks, per template (the home page's lists name the first product)."
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "hero": {
+          "_blocks": [
+            {
+              "id": "hero_heading",
+              "type": "hero_heading",
+              "props": {
+                "eyebrow": "Plant-based · Just add water",
+                "claim": "Six bottles of multi-surface spray in one paper sleeve. Drop a tablet into tap water and clean the whole kitchen."
+              }
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_plans",
+              "type": "purchase_plans",
+              "props": {}
+            },
+            {
+              "id": "add_ons",
+              "type": "add_ons",
+              "props": {
+                "products": {
+                  "from": "cross_sells",
+                  "limit": 2
+                }
+              }
+            },
+            {
+              "id": "quantity_box",
+              "type": "quantity_box",
+              "props": {
+                "show": "with quantity prices"
+              }
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "quantity_prices",
+              "type": "quantity_prices",
+              "props": {}
+            },
+            {
+              "id": "bundle_contents",
+              "type": "bundle_contents",
+              "props": {}
+            },
+            {
+              "id": "promise_chips",
+              "type": "promise_chips",
+              "props": {
+                "points": [
+                  {
+                    "icon": "truck",
+                    "text": "Free US shipping over $40"
+                  },
+                  {
+                    "icon": "leaf",
+                    "text": "No plastic bottles"
+                  },
+                  {
+                    "icon": "return",
+                    "text": "30-day returns"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "upgrade_card",
+              "type": "upgrade_card",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 2
+                },
+                "heading": "Start with the kit",
+                "text": "Two glass bottles and twelve tablets, boxed."
+              }
+            },
+            {
+              "id": "description_fold",
+              "type": "description_fold",
+              "props": {}
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "How to use",
+                "text": "Fill a glass spray bottle with 500 ml of lukewarm tap water.\nDrop in one tablet and wait ten minutes.\nSpray and wipe. No rinsing on most surfaces.",
+                "open": "closed"
+              }
+            },
+            {
+              "id": "collapsible_row_2",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Shipping and returns",
+                "text": "Free US shipping over $40, otherwise $5. Canada from $9.\nTry it for 30 days; if it isn't for you, we'll refund it.",
+                "open": "closed"
+              }
+            }
+          ]
+        }
       }
     }
-  },
+  ],
   "theme_settings_notes": "1. Make 'everyday-cleaning-tablets' the store's first product in Swell's featured order (the home page uses product: \"first\" for the hero, its add-ons and up-sells, what's inside, reviews and the sticky bar). 2. Products with theme_template \"simple\" use the theme's product.simple.json (buy box, related, bar); the hero product uses product.json. 3. Merge section_content.sections into the 'home' and 'product' templates by section id; {\"$image\": key} = the generated home_images URL. 4. Theme settings brand: announcement text 'Free US shipping over $40'; logo none (the store name shows); social none. 5. Page 'contact' uses template page.contact (the theme's): fill section 'contact' address with the store address and hours 'Mon–Fri, 9–5 Pacific'. 6. The 'our-story' page's image: home_images key 'story', as an <img> before its first paragraph. 7. No reviews app is installed, so the Reviews section stays hidden; customer quotes are invented for the demo. 8. Leave the footer newsletter on (group 'footer')."
 }

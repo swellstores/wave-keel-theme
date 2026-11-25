@@ -6,20 +6,85 @@
       "type": "product_hero",
       "props": {
         "product": "current",
-        "points": [],
-        "upgrade_heading": "Upgrade your kit",
-        "height": "screen",
-        "description": "tab",
-        "details": [],
-        "upsells": {
-          "from": "up_sells",
-          "limit": 2
+        "height": "screen"
+      },
+      "blocks": [
+        {
+          "id": "hero_heading",
+          "type": "hero_heading",
+          "props": {}
         },
-        "addons": {
-          "from": "cross_sells",
-          "limit": 2
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_plans",
+          "type": "purchase_plans",
+          "props": {}
+        },
+        {
+          "id": "add_ons",
+          "type": "add_ons",
+          "props": {
+            "products": {
+              "from": "cross_sells",
+              "limit": 2
+            }
+          }
+        },
+        {
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {
+            "show": "with quantity prices"
+          }
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "quantity_prices",
+          "type": "quantity_prices",
+          "props": {}
+        },
+        {
+          "id": "bundle_contents",
+          "type": "bundle_contents",
+          "props": {}
+        },
+        {
+          "id": "promise_chips",
+          "type": "promise_chips",
+          "props": {
+            "points": []
+          }
+        },
+        {
+          "id": "upgrade_card",
+          "type": "upgrade_card",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 2
+            },
+            "heading": "Upgrade your kit"
+          }
+        },
+        {
+          "id": "description_fold",
+          "type": "description_fold",
+          "props": {}
         }
-      }
+      ]
     },
     {
       "id": "benefits",

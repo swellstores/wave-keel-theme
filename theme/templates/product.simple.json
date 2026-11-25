@@ -6,20 +6,85 @@
       "type": "product_hero",
       "props": {
         "product": "current",
-        "description": "tab",
-        "details": [],
-        "points": [],
-        "addons": {
-          "from": "cross_sells",
-          "limit": 2
-        },
-        "upsells": {
-          "from": "up_sells",
-          "limit": 2
-        },
-        "upgrade_heading": "Pairs with",
         "height": "content"
-      }
+      },
+      "blocks": [
+        {
+          "id": "hero_heading",
+          "type": "hero_heading",
+          "props": {}
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_plans",
+          "type": "purchase_plans",
+          "props": {}
+        },
+        {
+          "id": "add_ons",
+          "type": "add_ons",
+          "props": {
+            "products": {
+              "from": "cross_sells",
+              "limit": 2
+            }
+          }
+        },
+        {
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {
+            "show": "with quantity prices"
+          }
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "quantity_prices",
+          "type": "quantity_prices",
+          "props": {}
+        },
+        {
+          "id": "bundle_contents",
+          "type": "bundle_contents",
+          "props": {}
+        },
+        {
+          "id": "promise_chips",
+          "type": "promise_chips",
+          "props": {
+            "points": []
+          }
+        },
+        {
+          "id": "upgrade_card",
+          "type": "upgrade_card",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 2
+            },
+            "heading": "Pairs with"
+          }
+        },
+        {
+          "id": "description_fold",
+          "type": "description_fold",
+          "props": {}
+        }
+      ]
     },
     {
       "id": "related",
