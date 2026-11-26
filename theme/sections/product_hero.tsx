@@ -91,6 +91,9 @@ export const styles = `
 & .kh-folds, & .kh-info .uk-product-rows { border-top: 1px solid var(--uk-color-line-strong); }
 & .kh-folds .uk-disclosure, & .kh-info .uk-product-rows .uk-disclosure { border-color: var(--uk-color-line-strong); }
 & .kh-info [data-block-type="description_fold"]:not(:empty) + .uk-product-rows { margin-top: calc(-1 * var(--uk-space-5)); border-top: 0; }
+& [data-block-type="hero_heading"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
+& [data-block-type="hero_heading"] .uk-stars > svg { stroke: none; }
+& [data-block-type="hero_heading"] .uk-stars > svg[fill="none"] { display: none; }
 @media (hover: hover) {
   & .kh-thumbs a:hover { outline-color: var(--uk-color-line-strong); }
   & .kh-thumbs a[aria-current="true"]:hover { outline-color: var(--uk-color-accent); }

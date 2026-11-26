@@ -1,5 +1,5 @@
 import type { SectionContext, SiteInfo, Translate } from 'ui-kit';
-import { Eyebrow, Heading, Icon, sectionProduct } from 'ui-kit';
+import { Eyebrow, Heading, sectionProduct, Stars } from 'ui-kit';
 
 // The buy box's heading: the merchant's small line, the product's name (the page's h1 on its own product page and on
 // the home page), its rating from a reviews app (linking to the reviews section, #reviews) and the pitch (the
@@ -28,9 +28,7 @@ export default function HeroHeading({ t, site, section, eyebrow, claim }: Props)
       <Heading level={own || kind === 'home' ? 1 : 2} size="xl">{item.name}</Heading>
       {rating ? (
         <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, margin: '0 0 var(--uk-space-3)', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-          <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-            {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={18} />)}
-          </span>
+          <Stars average={rating.average} size={18} />
           <a href="#reviews" style={{ color: 'inherit', textUnderlineOffset: 3 }}>{t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}</a>
         </p>
       ) : null}

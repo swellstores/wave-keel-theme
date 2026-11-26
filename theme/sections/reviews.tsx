@@ -1,5 +1,5 @@
 import type { ProductData, Translate } from 'ui-kit';
-import { AppEmbed, Container, Eyebrow, Heading, Icon, sectionColours, Text } from 'ui-kit';
+import { AppEmbed, Container, Eyebrow, Heading, sectionColours, Stars, Text } from 'ui-kit';
 
 // Swell's storefront API doesn't expose its native product reviews (verified 2026-11-13), so reviews come from a
 // reviews app: the rating the platform reads into the product (product.rating) and the app's own widget (its list, its form).
@@ -19,6 +19,13 @@ export const schema = {
   ],
 } as const;
 
+// The summary's stars: filled, the empty ones (and a half star's other half) faint.
+export const styles = `
+& .kr-summary .uk-stars { gap: 3px; color: var(--uk-color-highlight); }
+& .kr-summary .uk-stars > svg { stroke: none; }
+& .kr-summary .uk-stars > svg[fill="none"], & .kr-summary .uk-star-half > g { fill: currentColor; opacity: .25; }
+`;
+
 type Props = {
   t: Translate; product?: ProductData | null; eyebrow?: string; heading?: string; intro?: string; app?: string; block?: string; tone?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
@@ -37,15 +44,11 @@ export default function Reviews({ t, product, eyebrow, heading, intro, app, bloc
   if (!rating && !widget) return null;
   const average = rating ? Math.round(rating.average * 10) / 10 : 0;
   const summary = rating ? (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-2)', justifyItems: 'start' }}>
+    <div className="kr-summary" style={{ display: 'grid', gap: 'var(--uk-space-2)', justifyItems: 'start' }}>
       <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(3.5rem, 8vw, 5.5rem)', fontWeight: 800, lineHeight: 1, letterSpacing: '-0.04em', color: 'var(--uk-color-heading)' }} aria-hidden="true">
         {average.toFixed(1)}
       </span>
-      <span aria-hidden="true" style={{ display: 'inline-flex', gap: 3, color: 'var(--uk-color-highlight)' }}>
-        {Array.from({ length: 5 }, (_, i) => (
-          <span key={i} style={{ display: 'inline-grid', opacity: i < Math.round(rating.average) ? 1 : 0.25 }}><Icon name="star" size={22} /></span>
-        ))}
-      </span>
+      <Stars average={rating.average} size={22} />
       <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{t('product.rating', { average: String(average), count: String(rating.count) })}</p>
     </div>
   ) : null;
