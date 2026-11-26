@@ -55,6 +55,16 @@ export const schema = {
       { type: 'upgrade_card', props: { products: { from: 'up_sells', limit: 2 }, heading: 'Upgrade your kit' } }, { type: 'description_fold' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'hero_heading', props: { eyebrow: 'eyebrow', claim: 'claim' } },
+      { block: 'add_ons', props: { products: 'addons' } },
+      { block: 'quantity_box', when: { show_quantity: 'show' }, set: { show: 'always' } },
+      { block: 'promise_chips', props: { points: 'points' } },
+      { block: 'upgrade_card', props: { products: 'upsells', heading: 'upgrade_heading', text: 'upgrade_text' } },
+      { block: 'description_fold', when: { description: 'show' }, swap: 'product_description' },
+      { block: 'description_fold', when: { description: 'hide' }, remove: true },
+      { add: 'collapsible_row', items: 'details', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, after: 'description_fold' },
+    ],
   },
 } as const;
 
