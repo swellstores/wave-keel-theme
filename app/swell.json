@@ -1,36 +1,36 @@
 {
-	"id": "keel",
-	"name": "Keel",
-	"type": "theme",
-	"version": "1.0.6",
-	"description": "A theme for brands with one hero product or a few",
-	"support_email": "support@swell.is",
-	"documentation_url": "https://developers.swell.is/app-guides/wave",
-	"preview_src": "assets/preview.png",
-	"preview_mobile_src": "assets/preview-mobile.png",
-	"theme": {
-		"storefront": {
-			"app": "wave"
-		},
-		"listing": {
-			"industries": [
-				"single_product"
-			],
-			"styles": [
-				"bold"
-			],
-			"features": [
-				"subscriptions",
-				"sticky_buy",
-				"comparison",
-				"ingredients"
-			],
-			"catalog_sizes": [
-				"one",
-				"few"
-			],
-			"best_for": "Brands built around one hero product or a small range",
-			"demo_url": "https://rillmere-demo--safduzeh--preview.swell.store/__demo"
-		}
-	}
+  "id": "keel",
+  "name": "Keel",
+  "type": "theme",
+  "version": "1.0.6",
+  "description": "A theme for brands with one hero product or a few",
+  "support_email": "support@swell.is",
+  "documentation_url": "https://developers.swell.is/app-guides/wave",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "single_product"
+      ],
+      "styles": [
+        "bold"
+      ],
+      "features": [
+        "subscriptions",
+        "sticky_buy",
+        "comparison",
+        "ingredients"
+      ],
+      "catalog_sizes": [
+        "one",
+        "few"
+      ],
+      "best_for": "Brands built around one hero product or a small range",
+      "demo_url": "https://rillmere-demo--safduzeh--preview.swell.store/__demo"
+    }
+  }
 }
