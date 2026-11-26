@@ -23,7 +23,7 @@ export default function UpgradeCard({ t, section, products, heading, text }: Pro
     <div style={{ display: 'grid', gap: 'var(--uk-space-3)', padding: 'var(--uk-space-4)', border: '1px solid var(--uk-color-line-strong)', borderRadius: 'var(--uk-radius-md)' }}>
       {heading ? <h2 style={{ margin: 0, fontSize: 'var(--uk-text-xs)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{heading}</h2> : null}
       {text ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{text}</p> : null}
-      <SellList list={{ ...products, items }} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} sizes="64px" />
+      <SellList list={{ ...products, items }} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: (average, count) => t('product.rated', { average, count }) }} sizes="64px" />
     </div>
   );
 }
