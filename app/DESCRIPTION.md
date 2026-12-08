@@ -15,3 +15,5 @@ Keel is a theme for brands built around one hero product or a small range. Your 
 **Honest by default.** A new store gets plain sample copy, with no invented figures, press or reviews. Text meets contrast guidelines on every background, motion stays off for shoppers who ask for less, and the buy bar keeps its own room so nothing jumps as the page loads.
 
 **Good to know.** Reviews come from a reviews app's widget: Swell doesn't share product reviews with storefronts yet, so without an app that section stays empty. Plans, quantity prices, bundles, cross-sells and up-sells show once they are set up on the product in Swell. The bar can't carry option choices, so products with options are bought from the buy box. There is no product video or zoom, before-and-after photos sit side by side rather than in a slider, and there are no countdown timers, stock counters or free-shipping bars.
+
+**Free and open source.** Keel costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-keel-theme) under the MIT license.
