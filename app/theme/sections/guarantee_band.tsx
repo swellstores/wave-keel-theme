@@ -6,7 +6,7 @@ export const schema = {
   fields: [
     { id: 'badge', type: 'text', label: 'Badge figure, e.g. 30 or 100%' },
     { id: 'badge_label', type: 'text', label: 'Badge word, e.g. days' },
-    { id: 'icon', type: 'select', label: 'Icon (without a badge figure)', options: ['shield', 'return', 'heart', 'check', 'leaf', 'truck', 'clock'], default: 'shield' },
+    { id: 'icon', type: 'select', label: 'Icon', help: 'Shown when there is no badge figure.', options: ['shield', 'return', 'heart', 'check', 'leaf', 'truck', 'clock'], default: 'shield' },
     { id: 'heading', type: 'text', label: 'Promise' },
     { id: 'text', type: 'textarea', label: 'Details' },
     { id: 'link_label', type: 'text', label: 'Link label' },

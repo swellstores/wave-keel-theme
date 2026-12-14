@@ -7,11 +7,11 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
-    { id: 'ours_label', type: 'text', label: 'Your column (empty: the store\'s name)' },
+    { id: 'ours_label', type: 'text', label: 'Your column', help: 'Leave empty to use the store\'s name.' },
     { id: 'alt_1_label', type: 'text', label: 'Second column' },
-    { id: 'alt_2_label', type: 'text', label: 'Third column (empty: none)' },
+    { id: 'alt_2_label', type: 'text', label: 'Third column', help: 'Leave empty for no third column.' },
     {
-      id: 'rows', type: 'list', label: 'Rows (write yes or no for a tick or a cross)', max: 10,
+      id: 'rows', type: 'list', label: 'Rows', help: 'Write yes or no for a tick or a cross.', max: 10,
       item: [
         { id: 'feature', type: 'text', label: 'What is compared' },
         { id: 'ours', type: 'text', label: 'Yours' },

@@ -7,7 +7,7 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
     {
-      id: 'quotes', type: 'list', label: 'Quotes from your customers (with their permission)', max: 6,
+      id: 'quotes', type: 'list', label: 'Quotes from your customers', help: 'Use quotes only with the customer\'s permission.', max: 6,
       item: [
         { id: 'quote', type: 'textarea', label: 'Quote' },
         { id: 'name', type: 'text', label: 'Name' },

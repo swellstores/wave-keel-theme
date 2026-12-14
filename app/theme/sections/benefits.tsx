@@ -12,8 +12,8 @@ export const schema = {
     {
       id: 'items', type: 'list', label: 'Benefits', max: 4,
       item: [
-        { id: 'icon', type: 'select', label: 'Icon (icons layout)', options: ['sparkle', 'leaf', 'droplet', 'shield', 'heart', 'clock', 'check', 'star', 'gift', 'box', 'globe', 'truck', 'return', 'weight', 'ruler'], default: 'sparkle' },
-        { id: 'value', type: 'text', label: 'Big figure (numbers layout), e.g. 99%' },
+        { id: 'icon', type: 'select', label: 'Icon', help: 'For the icons layout.', options: ['sparkle', 'leaf', 'droplet', 'shield', 'heart', 'clock', 'check', 'star', 'gift', 'box', 'globe', 'truck', 'return', 'weight', 'ruler'], default: 'sparkle' },
+        { id: 'value', type: 'text', label: 'Big figure', help: 'For the numbers layout. For example, 99%.' },
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'text', type: 'textarea', label: 'Text' },
       ],

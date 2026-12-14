@@ -9,7 +9,7 @@ export const schema = {
   icon: 'text',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Small line above the name' },
-    { id: 'claim', type: 'textarea', label: 'Short pitch under the name (empty: the start of the product\'s description)' },
+    { id: 'claim', type: 'textarea', label: 'Short pitch under the name', help: 'Leave empty to use the start of the product\'s description.' },
   ],
 } as const;
 

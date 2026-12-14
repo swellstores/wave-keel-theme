@@ -27,7 +27,7 @@ export const schema = {
     },
     { id: 'show_quantity', type: 'select', label: 'Quantity box', options: ['hide', 'show'], retired: true },
     { id: 'gallery', type: 'select', label: 'Photos', options: ['left', 'right'], default: 'left' },
-    { id: 'height', type: 'select', label: 'Height (screen: the sticky bar shows once the hero scrolls away)', options: ['screen', 'content'], default: 'screen' },
+    { id: 'height', type: 'select', label: 'Height', help: 'With screen, the sticky bar shows once the hero scrolls away.', options: ['screen', 'content'], default: 'screen' },
     {
       id: 'points', type: 'list', label: 'Promises under the button', max: 4, retired: true,
       item: [

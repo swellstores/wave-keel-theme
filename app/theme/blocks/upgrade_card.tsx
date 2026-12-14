@@ -7,7 +7,7 @@ export const schema = {
   label: 'Upgrade card',
   icon: 'grid',
   fields: [
-    { id: 'products', type: 'product_list', label: 'Products (the product\'s up-sells)', max: 3, default: { from: 'up_sells', limit: 2 } },
+    { id: 'products', type: 'product_list', label: 'Products', help: 'The product\'s up-sells.', max: 3, default: { from: 'up_sells', limit: 2 } },
     { id: 'heading', type: 'text', label: 'Heading', default: 'Upgrade your kit' },
     { id: 'text', type: 'text', label: 'Line' },
   ],
