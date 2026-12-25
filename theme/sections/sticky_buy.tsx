@@ -48,7 +48,7 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
   const buyable = current ? current.available : variants.length ? variants.some((v) => v.available) : item.available;
   // a product that can't be bought gets no bar: it would hold the screen with nothing to do (the hero says sold out)
   if (!buyable) return null;
-  const quick = options.length === 0;
+  const quick = options.length === 0 && item.bundle_choices !== true; // (a bundle's sizes are chosen in the hero)
   const onceFirst = settings.purchase_default === 'standard' && purchase.standard;
   const showPills = quick && plans.length > 0 && show_plans !== 'hide' && !onceFirst;
   const phones = settings.sticky_bar === 'phones' ? 'ks-phones' : undefined;
