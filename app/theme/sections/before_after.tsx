@@ -49,7 +49,7 @@ export default function BeforeAfter({ eyebrow, heading, intro, pairs = [], shape
         <Image src={img.url} alt={img.alt ?? ''} width={800} height={800} sizes="(max-width: 900px) 50vw, 300px" />
       </div>
       {label ? (
-        <figcaption style={{ position: 'absolute', left: 10, top: 10, padding: '4px 12px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-bg)', fontSize: 'var(--uk-text-xs)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>
+        <figcaption style={{ position: 'absolute', insetInlineStart: 10, top: 10, padding: '4px 12px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-bg)', fontSize: 'var(--uk-text-xs)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>
           {label}
         </figcaption>
       ) : null}

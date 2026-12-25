@@ -47,7 +47,7 @@ function Cell({ value, ours, t }: { value?: string; ours: boolean; t: Translate 
       </span>
     );
   }
-  return <span>{v}</span>;
+  return <bdi>{v}</bdi>;
 }
 
 // The merchant's own comparison: their product against one or two alternatives, row by row. Every claim is the
@@ -75,7 +75,7 @@ export default function Comparison({ t, site, eyebrow, heading, intro, ours_labe
         ) : null}
         <div style={{ maxWidth: 880, margin: '0 auto', overflowX: 'auto' }}>
           <table style={{ width: '100%', minWidth: third ? 340 : 300, borderCollapse: 'separate', borderSpacing: 0, fontSize: 'var(--uk-text-md)' }}>
-            {caption ? <caption style={{ captionSide: 'bottom', padding: 'var(--uk-space-4) 0 0', fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)', textAlign: 'left' }}>{caption}</caption> : null}
+            {caption ? <caption style={{ captionSide: 'bottom', padding: 'var(--uk-space-4) 0 0', fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)', textAlign: 'start' }}>{caption}</caption> : null}
             <thead>
               <tr>
                 <td style={{ width: third ? '31%' : '40%' }} />
@@ -86,7 +86,7 @@ export default function Comparison({ t, site, eyebrow, heading, intro, ours_labe
             <tbody>
               {shown.map((r, i) => (
                 <tr key={i}>
-                  <th scope="row" style={{ padding: '14px 12px 14px 0', fontSize: 'var(--uk-text-sm)', lineHeight: 1.35, fontWeight: 600, textAlign: 'left', color: 'var(--uk-color-heading)', borderTop: '1px solid var(--uk-color-line)' }}>{r.feature}</th>
+                  <th scope="row" style={{ padding: '14px 0', paddingInlineEnd: 12, fontSize: 'var(--uk-text-sm)', lineHeight: 1.35, fontWeight: 600, textAlign: 'start', color: 'var(--uk-color-heading)', borderTop: '1px solid var(--uk-color-line)' }}>{r.feature}</th>
                   <td style={{ padding: '12px 10px', textAlign: 'center', fontWeight: 600, background: 'var(--uk-color-accent-soft)', color: 'var(--uk-color-heading)', borderTop: '1px solid var(--uk-color-line)', borderRadius: i === shown.length - 1 ? '0 0 var(--uk-radius-md) var(--uk-radius-md)' : undefined }}>
                     <Cell value={r.ours} ours t={t} />
                   </td>

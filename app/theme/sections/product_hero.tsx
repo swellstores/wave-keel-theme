@@ -78,12 +78,13 @@ export const schema = {
 export const styles = `
 & .kh-slides { display: grid; margin: 0; padding: 0; list-style: none; }
 & .kh-more { display: none; }
+@media (min-width: 901px) { & .kh-gallery--end { order: 1; } }
 & .kh-thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: var(--uk-space-2); margin: 0; padding: 0; list-style: none; }
 & .kh-thumbs a { outline: 2px solid transparent; outline-offset: 2px; }
 & .kh-thumbs a[aria-current="true"] { outline-color: var(--uk-color-accent); }
 & .kh-tiers { width: 100%; border-collapse: collapse; font-size: var(--uk-text-sm); }
-& .kh-tiers th, & .kh-tiers td { padding: 6px 0; border-top: 1px solid var(--uk-color-line); text-align: left; }
-& .kh-tiers td:last-child { text-align: right; font-weight: 700; color: var(--uk-color-heading); }
+& .kh-tiers th, & .kh-tiers td { padding: 6px 0; border-top: 1px solid var(--uk-color-line); text-align: start; }
+& .kh-tiers td:last-child { text-align: end; font-weight: 700; color: var(--uk-color-heading); }
 & .kh-info > .uk-product-info > :is(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty),:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty) ~ *):is(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty),:has(~ :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty))) { padding-inline: var(--uk-space-5); background: var(--uk-color-muted-bg); }
 & .kh-info > .uk-product-info > :is(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty),:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty) ~ *):is(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty),:has(~ :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty))):has(~ :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty)) { padding-bottom: var(--uk-space-5); margin-bottom: calc(-1 * var(--uk-space-5)); }
 & .kh-info > .uk-product-info > :is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty):not(:is([data-block-type=product_price],[data-block-type=variant_picker],[data-block-type=purchase_plans],[data-block-type=add_ons],[data-block-type=quantity_box],[data-block-type=add_to_cart],[data-block-type=product_stock],[data-block-type=quantity_prices]):not(:empty) ~ *) { padding-top: var(--uk-space-5); border-top-left-radius: var(--uk-radius-lg); border-top-right-radius: var(--uk-radius-lg); }
@@ -136,9 +137,9 @@ export default function ProductHero(p: Props) {
   const right = p.gallery === 'right';
   // the store's buying choice (Theme settings): which purchase option the form starts on
   const settings = p.site?.theme_settings ?? {};
-  // the photos lead in the markup, so a phone shows them first; photos on the right are placed by the grid's direction
+  // the photos lead in the markup, so a phone shows them first; photos on the right are placed by order on wide screens
   const gallery = (
-    <div className="kh-gallery" style={{ display: 'grid', gap: 'var(--uk-space-3)', direction: 'ltr' }}>
+    <div className={right ? 'kh-gallery kh-gallery--end' : 'kh-gallery'} style={{ display: 'grid', gap: 'var(--uk-space-3)' }}>
       <ul className={more.length ? 'kh-slides kh-slides--many' : 'kh-slides'} aria-label={item.name}>
         <li className="uk-media kh-slide" style={{ aspectRatio: '1 / 1', borderRadius: 'var(--uk-radius-lg)' }}>
           {main ? (
@@ -167,7 +168,7 @@ export default function ProductHero(p: Props) {
     </div>
   );
   const box = (
-    <div id="buy" className="kh-info" style={{ scrollMarginTop: 24, direction: 'ltr' }}>
+    <div id="buy" className="kh-info" style={{ scrollMarginTop: 24 }}>
       <ProductInfo
         product={item} primary={own} locale={p.site?.locale} blocks={p.blocks} purchaseDefault={settings.purchase_default === 'standard' ? 'standard' : 'subscription'}
         pricesHidden={pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: p.site?.theme_settings?.apply_page })}
@@ -177,7 +178,7 @@ export default function ProductHero(p: Props) {
   return (
     <section style={{ position: 'relative', zIndex: 41, display: 'grid', alignContent: 'center', minHeight: p.height === 'content' ? undefined : '100svh', padding: 'var(--uk-space-7) 0 var(--uk-section-sm)', background: 'var(--uk-color-bg)', ...sectionColours(p) }}>
       <Container>
-        <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 80px)', alignItems: 'start', direction: right ? 'rtl' : 'ltr' }}>
+        <div className="uk-split" style={{ gridTemplateColumns: right ? 'minmax(0, 1fr) minmax(0, 1.1fr)' : 'minmax(0, 1.1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 80px)', alignItems: 'start' }}>
           {gallery}
           {box}
         </div>

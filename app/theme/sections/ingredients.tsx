@@ -58,7 +58,7 @@ export default function Ingredients({ eyebrow, heading, intro, image, items = []
               <div>
                 <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '4px 10px', margin: '0 0 4px' }}>
                   {it.name ? <span style={{ fontWeight: 700, color: 'var(--uk-color-heading)' }}>{it.name}</span> : null}
-                  {it.amount ? <span style={{ padding: '1px 10px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-accent-soft)', fontSize: 'var(--uk-text-xs)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>{it.amount}</span> : null}
+                  {it.amount ? <span style={{ padding: '1px 10px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-accent-soft)', fontSize: 'var(--uk-text-xs)', fontWeight: 700, color: 'var(--uk-color-heading)' }}><bdi>{it.amount}</bdi></span> : null}
                 </p>
                 {it.text ? <p style={{ margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>{it.text}</p> : null}
               </div>
@@ -69,9 +69,9 @@ export default function Ingredients({ eyebrow, heading, intro, image, items = []
       {specs.length ? (
         <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 200px), 1fr))', gap: 0, margin: 'var(--uk-space-6) 0 0', borderTop: '1px solid var(--uk-color-line)' }}>
           {specs.map((a) => (
-            <div key={a.id} style={{ padding: 'var(--uk-space-4) var(--uk-space-4) var(--uk-space-4) 0', borderBottom: '1px solid var(--uk-color-line)' }}>
+            <div key={a.id} style={{ padding: 'var(--uk-space-4) 0', paddingInlineEnd: 'var(--uk-space-4)', borderBottom: '1px solid var(--uk-color-line)' }}>
               <dt style={{ fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-              <dd style={{ margin: '4px 0 0', fontWeight: 700, color: 'var(--uk-color-heading)' }}>{a.values.join(', ')}</dd>
+              <dd style={{ margin: '4px 0 0', fontWeight: 700, color: 'var(--uk-color-heading)' }}><bdi>{a.values.join(', ')}</bdi></dd>
             </div>
           ))}
         </dl>

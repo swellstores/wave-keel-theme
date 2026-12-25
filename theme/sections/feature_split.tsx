@@ -23,6 +23,10 @@ export const schema = {
   ],
 } as const;
 
+export const styles = `
+@media (min-width: 901px) { & .kf-photo--end { order: 1; } }
+`;
+
 type Props = {
   eyebrow?: string; heading?: string; text?: string; points?: { text?: string }[]; cta_label?: string; cta_href?: string; image?: { url: string; alt?: string };
   image_side?: string; art?: string; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
@@ -30,25 +34,26 @@ type Props = {
 
 // A photo beside the merchant's heading, text and a checklist of short points (each ticked in the brand color), with a
 // button (to the buy box by default). Stacked on a phone, the photo first: the photo leads in the markup, and a
-// right-hand photo is placed by the grid's direction (each side set back to left-to-right inside). Use several with the
+// right-hand photo is placed by order on wide screens (the styles' 900 px breakpoint, ui-kit's own). Use several with the
 // photo on alternating sides for a long landing page. Without a photo the theme's artwork fills its place (unless
 // hidden). Nothing until the merchant writes a heading or text.
 export default function FeatureSplit({ eyebrow, heading, text, points = [], cta_label, cta_href, image, image_side = 'right', art = 'show', tone = 'page', ...colours }: Props) {
   if (!heading && !text) return null;
   const shown = points.filter((p) => p && p.text);
   const left = image_side === 'left';
+  const at = left ? 'uk-media' : 'uk-media kf-photo--end';
   const photo = image ? (
-    <div className="uk-media" style={{ direction: 'ltr', aspectRatio: '5 / 4', borderRadius: 'var(--uk-radius-lg)' }}>
+    <div className={at} style={{ aspectRatio: '5 / 4', borderRadius: 'var(--uk-radius-lg)' }}>
       <Image src={image.url} alt={image.alt ?? ''} width={1200} height={960} sizes="(max-width: 900px) 100vw, 580px" />
     </div>
   ) : art !== 'hide' ? (
     // the theme's artwork (Design: art) fills a media box that holds only a drawing
-    <div className="uk-media" style={{ direction: 'ltr', aspectRatio: '5 / 4', borderRadius: 'var(--uk-radius-lg)' }}>
+    <div className={at} style={{ aspectRatio: '5 / 4', borderRadius: 'var(--uk-radius-lg)' }}>
       <svg viewBox="0 0 5 4" aria-hidden="true" />
     </div>
   ) : null;
   const words = (
-    <div style={{ direction: 'ltr' }}>
+    <div>
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
       {heading ? <Heading>{heading}</Heading> : null}
       {text ? <Text size="lg" tone="muted">{text}</Text> : null}
@@ -71,7 +76,7 @@ export default function FeatureSplit({ eyebrow, heading, text, points = [], cta_
     <section style={{ padding: 'var(--uk-section-lg) 0', background: tone === 'tint' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(colours) }}>
       <Container>
         {photo ? (
-          <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 88px)', alignItems: 'center', direction: left ? 'ltr' : 'rtl' }}>
+          <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 88px)', alignItems: 'center' }}>
             {photo}
             {words}
           </div>

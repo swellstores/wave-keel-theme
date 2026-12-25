@@ -14,7 +14,7 @@ export default function QuantityPrices({ t, site, section }: Props) {
   const qty = (min: number, max: number | null) => (max === min ? String(min) : max === null ? t('landing.tier_from', { min }) : t('landing.tier_range', { min, max }));
   return (
     <table className="kh-tiers">
-      <caption style={{ captionSide: 'top', paddingBottom: 'var(--uk-space-2)', textAlign: 'left', fontSize: 'var(--uk-text-sm)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>{t('landing.tiers')}</caption>
+      <caption style={{ captionSide: 'top', paddingBottom: 'var(--uk-space-2)', textAlign: 'start', fontSize: 'var(--uk-text-sm)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>{t('landing.tiers')}</caption>
       <tbody>
         <tr><th scope="row">{qty(1, tiers[0].min - 1)}</th><td>{item.price ? t('landing.tier_each', { price: item.price.formatted }) : null}</td></tr>
         {tiers.map((tier, i) => (

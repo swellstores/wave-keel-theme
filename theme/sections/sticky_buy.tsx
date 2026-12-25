@@ -1,10 +1,10 @@
 import type { ProductData, SiteInfo, Translate } from 'ui-kit';
 import { Image, periodText, Price } from 'ui-kit';
 
-// A buy bar fixed to the bottom of the window, for long product pages: the product's photo, name and price, its
+// A buy bar that stays at the bottom of the window, for long product pages: the product's photo, name and price, its
 // subscription plans as pills, and the button. It shows the same product as the hero (the page's own on a product page;
-// a picked one on the home page). Put it last in the page's sections: it keeps room for itself there, so it never covers
-// the end of the page's content.
+// a picked one on the home page). Put it last in the page's sections: it comes to rest there, above the footer, so it
+// covers neither the end of the page's content nor the footer.
 export const schema = {
   label: 'Sticky buy bar',
   fields: [
@@ -14,9 +14,12 @@ export const schema = {
   ],
 } as const;
 
-// Phones and small tablets only (Theme settings: Sticky buy bar): the bar and the room it keeps are hidden on wider
-// screens, at ui-kit's own phone breakpoint.
+// The section itself sticks, within the page's content (a fixed bar hid the footer's last line for good); in a very short
+// window (a browser zoomed in, a phone on its side) it stays in its place, or it would take a third of what shows.
+// Phones and small tablets only (Theme settings: Sticky buy bar): hidden on wider screens, at ui-kit's phone breakpoint.
 export const styles = `
+& { position: sticky; bottom: 0; z-index: 40; }
+@media (max-height: 400px) { & { position: relative; bottom: auto; } }
 @media (min-width: 901px) {
   & .ks-phones { display: none; }
 }
@@ -68,9 +71,9 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
           <input type="radio" name="purchase_option[plan_id]" value={pl.id} defaultChecked={i === 0} />
           <span style={{ whiteSpace: 'nowrap', minHeight: 36, borderColor: 'var(--uk-color-line)' }}>
             {pl.name}
-            <span style={{ marginLeft: 6, opacity: 0.8 }}>{[pl.price.formatted, periodText(pl.interval_count, pl.interval, site?.locale)].filter(Boolean).join(' · ')}</span>
+            <span style={{ marginInlineStart: 6, opacity: 0.8 }}>{[pl.price.formatted, periodText(pl.interval_count, pl.interval, site?.locale)].filter(Boolean).join(' · ')}</span>
             {pl.savings && settings.plan_savings !== false && t('product.save') ? (
-              <span style={{ marginLeft: 8, padding: '2px 8px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-accent-soft)', color: 'var(--uk-color-accent-strong)', fontSize: 'var(--uk-text-xs)', fontWeight: 700 }}>
+              <span style={{ marginInlineStart: 8, padding: '2px 8px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-accent-soft)', color: 'var(--uk-color-accent-strong)', fontSize: 'var(--uk-text-xs)', fontWeight: 700 }}>
                 {t('product.save', { percent: pl.savings })}
               </span>
             ) : null}
@@ -85,7 +88,7 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
   const info = (
     <div style={{ display: 'flex', alignItems: 'center', minWidth: 0 }}>
       {item.image ? (
-        <span className="uk-media" style={{ flex: 'none', width: 'clamp(0px, calc((100vw - 560px) * 1000), 48px)', height: 48, marginRight: 'clamp(0px, calc((100vw - 560px) * 1000), 12px)', borderRadius: 'var(--uk-radius-sm)' }}>
+        <span className="uk-media" style={{ flex: 'none', width: 'clamp(0px, calc((100vw - 560px) * 1000), 48px)', height: 48, marginInlineEnd: 'clamp(0px, calc((100vw - 560px) * 1000), 12px)', borderRadius: 'var(--uk-radius-sm)' }}>
           <Image image={item.image} alt="" width={96} height={96} sizes="48px" />
         </span>
       ) : null}
@@ -120,8 +123,6 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
       </button>
     );
   }
-  // Two siblings, not one wrapper: the room the bar keeps at the end of the content, and the bar. A wrapper would be what
-  // the lively motion moves (main>[data-section]>*), and a moved (transformed) element would hold the fixed bar inside it.
   // One row: the product left, the button right; the plan pills (when shown) on a second row, scrolling sideways
   // when they don't fit. The bar's colors go in --bar-* here and become the ui-kit tokens one level in, so a token
   // never reads itself (the ink tone paints the ink as the ground).
@@ -134,18 +135,14 @@ export default function StickyBuy({ t, site, product, show_plans = 'show', tone 
       {pills}
     </div>
   );
-  return (
-    <>
-      <div aria-hidden="true" className={phones} style={{ height: showPills ? 124 : 76 }} />
-      {quick ? (
-        <form method="post" action="/cart/add" data-site-form="cart-add" aria-label={item.name} className={phones} style={{ position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 40, borderTop: '1px solid var(--uk-color-line)', boxShadow: '0 -10px 30px rgba(16, 13, 36, .08)', background: bg, color: fg, '--bar-bg': bg, '--bar-fg': fg, '--bar-muted': muted, '--bar-fill': fill, '--bar-label': label }}>
-          <input type="hidden" name="product_id" value={item.id} />
-          {current ? <input type="hidden" name="variant_id" value={current.id} /> : null}
-          {row}
-        </form>
-      ) : (
-        <div role="region" aria-label={item.name} className={phones} style={{ position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 40, borderTop: '1px solid var(--uk-color-line)', boxShadow: '0 -10px 30px rgba(16, 13, 36, .08)', background: bg, color: fg, '--bar-bg': bg, '--bar-fg': fg, '--bar-muted': muted, '--bar-fill': fill, '--bar-label': label }}>{row}</div>
-      )}
-    </>
+  // (animation: the section's children rise into view with the lively motion; a bar that is always in view doesn't)
+  return quick ? (
+    <form method="post" action="/cart/add" data-site-form="cart-add" aria-label={item.name} className={phones} style={{ animation: 'none', borderTop: '1px solid var(--uk-color-line)', boxShadow: '0 -10px 30px rgba(16, 13, 36, .08)', background: bg, color: fg, '--bar-bg': bg, '--bar-fg': fg, '--bar-muted': muted, '--bar-fill': fill, '--bar-label': label }}>
+      <input type="hidden" name="product_id" value={item.id} />
+      {current ? <input type="hidden" name="variant_id" value={current.id} /> : null}
+      {row}
+    </form>
+  ) : (
+    <div role="region" aria-label={item.name} className={phones} style={{ animation: 'none', borderTop: '1px solid var(--uk-color-line)', boxShadow: '0 -10px 30px rgba(16, 13, 36, .08)', background: bg, color: fg, '--bar-bg': bg, '--bar-fg': fg, '--bar-muted': muted, '--bar-fill': fill, '--bar-label': label }}>{row}</div>
   );
 }
