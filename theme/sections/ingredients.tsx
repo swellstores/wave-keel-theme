@@ -27,9 +27,9 @@ export const schema = {
   ],
 } as const;
 
-type Item = { image?: { url: string; alt?: string }; name?: string; amount?: string; text?: string };
+type Item = { image?: { url: string; alt?: string; focal?: { x: number; y: number } }; name?: string; amount?: string; text?: string };
 type Props = {
-  eyebrow?: string; heading?: string; intro?: string; image?: { url: string; alt?: string }; items?: Item[]; product?: ProductData | null; show_attributes?: string;
+  eyebrow?: string; heading?: string; intro?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } }; items?: Item[]; product?: ProductData | null; show_attributes?: string;
   tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
@@ -52,7 +52,7 @@ export default function Ingredients({ eyebrow, heading, intro, image, items = []
             <li key={i} style={{ display: 'grid', gridTemplateColumns: it.image ? '56px minmax(0, 1fr)' : 'minmax(0, 1fr)', gap: 'var(--uk-space-4)', alignItems: 'start' }}>
               {it.image ? (
                 <span className="uk-media" style={{ width: 56, height: 56, borderRadius: 'var(--uk-radius-pill)' }}>
-                  <Image src={it.image.url} alt={it.image.alt ?? ''} width={112} height={112} sizes="56px" />
+                  <Image src={it.image.url} focal={it.image.focal} alt={it.image.alt ?? ''} width={112} height={112} sizes="56px" />
                 </span>
               ) : null}
               <div>
@@ -84,7 +84,7 @@ export default function Ingredients({ eyebrow, heading, intro, image, items = []
         {image ? (
           <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 0.9fr) minmax(0, 1.1fr)', gap: 'var(--uk-space-8)', alignItems: 'start' }}>
             <div className="uk-media" style={{ aspectRatio: '4 / 5', borderRadius: 'var(--uk-radius-lg)' }}>
-              <Image src={image.url} alt={image.alt ?? ''} width={1000} height={1250} sizes="(max-width: 900px) 100vw, 520px" />
+              <Image src={image.url} focal={image.focal} alt={image.alt ?? ''} width={1000} height={1250} sizes="(max-width: 900px) 100vw, 520px" />
             </div>
             {body}
           </div>

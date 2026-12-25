@@ -23,7 +23,7 @@ export const schema = {
   ],
 } as const;
 
-type Quote = { quote?: string; name?: string; detail?: string; photo?: { url: string; alt?: string } };
+type Quote = { quote?: string; name?: string; detail?: string; photo?: { url: string; alt?: string; focal?: { x: number; y: number } } };
 type Props = { eyebrow?: string; heading?: string; intro?: string; quotes?: Quote[]; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string };
 
 // Quotes the merchant collected from real customers, as cards: the quote, then the customer's photo, name and detail.
@@ -58,7 +58,7 @@ export default function CustomerQuotes({ eyebrow, heading, intro, quotes = [], t
                   <figcaption style={{ display: 'flex', alignItems: 'center', gap: 'var(--uk-space-3)' }}>
                     {q.photo ? (
                       <span className="uk-media" style={{ flex: 'none', width: 44, height: 44, borderRadius: 'var(--uk-radius-pill)' }}>
-                        <Image src={q.photo.url} alt="" width={88} height={88} sizes="44px" />
+                        <Image src={q.photo.url} focal={q.photo.focal} alt="" width={88} height={88} sizes="44px" />
                       </span>
                     ) : null}
                     <span style={{ display: 'grid', fontSize: 'var(--uk-text-sm)' }}>

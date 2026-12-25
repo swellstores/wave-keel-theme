@@ -36,11 +36,11 @@ export default function GuaranteeBand({ badge, badge_label, icon = 'shield', hea
     >
       <Container>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: 'var(--uk-space-6) var(--uk-space-8)', maxWidth: 980, margin: '0 auto' }}>
-          <div aria-hidden={badge ? undefined : 'true'} style={{ display: 'grid', placeItems: 'center', alignContent: 'center', flex: 'none', width: 156, height: 156, borderRadius: 'var(--uk-radius-pill)', border: brand ? '2px dashed var(--uk-color-on-accent-muted)' : '2px dashed var(--uk-color-accent)', color: brand ? 'var(--uk-color-on-accent)' : 'var(--uk-color-accent)', textAlign: 'center' }}>
+          <div aria-hidden={badge ? undefined : 'true'} style={{ display: 'grid', placeItems: 'center', alignContent: 'center', flex: 'none', width: 156, height: 156, padding: 14, borderRadius: 'var(--uk-radius-pill)', border: brand ? '2px dashed var(--uk-color-on-accent-muted)' : '2px dashed var(--uk-color-accent)', color: brand ? 'var(--uk-color-on-accent)' : 'var(--uk-color-accent)', textAlign: 'center' }}>
             {badge ? (
               <>
-                <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: badge.length > 4 ? 32 : 48, fontWeight: 800, lineHeight: 1, letterSpacing: '-0.03em' }}>{badge}</span>
-                {badge_label ? <span style={{ marginTop: 4, fontSize: 'var(--uk-text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase' }}>{badge_label}</span> : null}
+                <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: badge.length > 14 ? 14 : badge.length > 7 ? 20 : badge.length > 4 ? 32 : 48, maxWidth: '100%', maxHeight: badge.length > 14 ? '4.8em' : undefined, overflow: badge.length > 14 ? 'hidden' : undefined, overflowWrap: 'anywhere', fontWeight: 800, lineHeight: badge.length > 14 ? 1.2 : 1, letterSpacing: '-0.03em' }}>{badge}</span>
+                {badge_label ? <span style={{ maxWidth: '100%', maxHeight: '4.8em', overflow: 'hidden', overflowWrap: 'anywhere', marginTop: 4, fontSize: 'var(--uk-text-xs)', fontWeight: 700, letterSpacing: badge_label.length > 14 ? '.06em' : '.12em', textTransform: 'uppercase' }}>{badge_label}</span> : null}
               </>
             ) : <Icon name={icon} size={56} />}
           </div>

@@ -53,7 +53,7 @@ export default function Reviews({ t, product, eyebrow, heading, intro, app, bloc
     </div>
   ) : null;
   return (
-    <section id="reviews" style={{ padding: 'var(--uk-section-lg) 0', background: tone === 'tint' ? 'var(--uk-color-muted-bg)' : undefined, scrollMarginTop: 24, ...sectionColours(colours) }}>
+    <section id="reviews" style={{ padding: 'var(--uk-section-lg) 0', background: tone === 'tint' ? 'var(--uk-color-muted-bg)' : undefined, scrollMarginTop: 24, ...sectionColours(colours), '--uk-color-highlight': colours.background_colour ? 'var(--uk-color-ink)' : undefined }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: widget ? 'minmax(0, 1fr) minmax(0, 2fr)' : 'minmax(0, 1fr)', gap: 'var(--uk-space-8)', alignItems: 'start' }}>
           <div>

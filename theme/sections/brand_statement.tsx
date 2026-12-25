@@ -16,7 +16,7 @@ export const schema = {
 } as const;
 
 type Props = {
-  eyebrow?: string; statement?: string; text?: string; cta_label?: string; cta_href?: string; image?: { url: string; alt?: string }; tone?: string;
+  eyebrow?: string; statement?: string; text?: string; cta_label?: string; cta_href?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } }; tone?: string;
   background_colour?: string; text_colour?: string;
 };
 
@@ -46,7 +46,7 @@ export default function BrandStatement({ eyebrow, statement, text, cta_label, ct
           <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 1fr)', gap: 'var(--uk-space-8)', alignItems: 'center' }}>
             {words}
             <div className="uk-media" style={{ aspectRatio: '1 / 1', borderRadius: 'var(--uk-radius-lg)' }}>
-              <Image src={image.url} alt={image.alt ?? ''} width={1200} height={1200} sizes="(max-width: 900px) 100vw, 520px" />
+              <Image src={image.url} focal={image.focal} alt={image.alt ?? ''} width={1200} height={1200} sizes="(max-width: 900px) 100vw, 520px" />
             </div>
           </div>
         ) : <div style={{ maxWidth: 980, margin: '0 auto' }}>{words}</div>}

@@ -26,12 +26,17 @@ export const schema = {
   ],
 } as const;
 
-type Photo = { url: string; alt?: string };
+type Photo = { url: string; alt?: string; focal?: { x: number; y: number } };
 type Pair = { before?: Photo; after?: Photo; before_label?: string; after_label?: string; caption?: string };
 type Props = {
   eyebrow?: string; heading?: string; intro?: string; pairs?: Pair[]; shape?: string; note?: string; tone?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
+
+// three pairs: two beside each other, the third in the middle under them
+export const styles = `
+@media (min-width: 781px) { & .kb-pairs--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } & .kb-pairs--3 > :last-child { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--uk-space-7)) / 2); } }
+`;
 
 const RATIO: Record<string, string> = { square: '1 / 1', portrait: '4 / 5', landscape: '4 / 3' };
 
@@ -46,7 +51,7 @@ export default function BeforeAfter({ eyebrow, heading, intro, pairs = [], shape
   const photo = (img: Photo, label: string | undefined) => (
     <figure style={{ position: 'relative', margin: 0 }}>
       <div className="uk-media" style={{ aspectRatio: ratio, borderRadius: 'var(--uk-radius-md)' }}>
-        <Image src={img.url} alt={img.alt ?? ''} width={800} height={800} sizes="(max-width: 900px) 50vw, 300px" />
+        <Image src={img.url} focal={img.focal} alt={img.alt ?? ''} width={800} height={800} sizes="(max-width: 900px) 50vw, 300px" />
       </div>
       {label ? (
         <figcaption style={{ position: 'absolute', insetInlineStart: 10, top: 10, padding: '4px 12px', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-bg)', fontSize: 'var(--uk-text-xs)', fontWeight: 700, color: 'var(--uk-color-heading)' }}>
@@ -65,7 +70,7 @@ export default function BeforeAfter({ eyebrow, heading, intro, pairs = [], shape
             {intro ? <Text size="lg" tone="muted">{intro}</Text> : null}
           </div>
         ) : null}
-        <ul style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(min(100%, ${shown.length > 1 ? 340 : 480}px), 1fr))`, gap: 'var(--uk-space-7)', maxWidth: shown.length > 1 ? undefined : 760, margin: '0 auto', padding: 0, listStyle: 'none' }}>
+        <ul className={shown.length === 3 ? 'kb-pairs--3' : undefined} style={{ display: 'grid', overflowWrap: 'anywhere', gridTemplateColumns: shown.length === 3 ? undefined : `repeat(auto-fit, minmax(min(100%, ${shown.length > 1 ? 340 : 480}px), 1fr))`, gap: 'var(--uk-space-7)', maxWidth: shown.length > 1 ? undefined : 760, margin: '0 auto', padding: 0, listStyle: 'none' }}>
           {shown.map((p, i) => (
             <li key={i}>
               <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'var(--uk-space-2)' }}>

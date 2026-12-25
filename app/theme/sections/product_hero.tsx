@@ -76,6 +76,10 @@ export const schema = {
 // box's padding at the sides and reaching down into the gap under it, the first with the top padding and corners, the
 // last with the bottom's. A block with nothing to show is empty (not displayed) and doesn't count.
 export const styles = `
+& .no-item{padding:var(--uk-section-sm) 0}
+& .no-item:not(:has([data-block]>*)){display:none}
+& .no-item [data-block]:empty{display:none}
+& .no-item .uk-container>div{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--uk-space-4);max-width:640px}
 & .kh-slides { display: grid; margin: 0; padding: 0; list-style: none; }
 & .kh-more { display: none; }
 @media (min-width: 901px) { & .kh-gallery--end { order: 1; } }
@@ -127,7 +131,8 @@ type Props = {
 export default function ProductHero(p: Props) {
   const { t } = p;
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the blocks alone
+  // no product (none chosen, or a deleted one): the blocks that need none, within the page's width
+  if (!item) return p.blocks ? <section className="no-item"><Container><div>{p.blocks}</div></Container></section> : null;
   const kind = p.site?.page.kind;
   const own = kind === 'product' && item.url === p.site?.page.path;
   const main = item.selected?.image ?? item.image;
@@ -176,7 +181,7 @@ export default function ProductHero(p: Props) {
     </div>
   );
   return (
-    <section style={{ position: 'relative', zIndex: 41, display: 'grid', alignContent: 'center', minHeight: p.height === 'content' ? undefined : '100svh', padding: 'var(--uk-space-7) 0 var(--uk-section-sm)', background: 'var(--uk-color-bg)', ...sectionColours(p) }}>
+    <section style={{ position: 'relative', zIndex: 41, display: 'grid', alignContent: 'center', minHeight: p.height === 'content' ? undefined : '100svh', padding: 'var(--uk-space-7) 0 var(--uk-section-sm)', background: 'var(--uk-color-bg)', ...sectionColours(p), '--uk-color-highlight': p.background_colour ? 'var(--uk-color-ink)' : undefined }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: right ? 'minmax(0, 1fr) minmax(0, 1.1fr)' : 'minmax(0, 1.1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 80px)', alignItems: 'start' }}>
           {gallery}

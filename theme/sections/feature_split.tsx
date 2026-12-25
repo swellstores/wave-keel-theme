@@ -28,7 +28,7 @@ export const styles = `
 `;
 
 type Props = {
-  eyebrow?: string; heading?: string; text?: string; points?: { text?: string }[]; cta_label?: string; cta_href?: string; image?: { url: string; alt?: string };
+  eyebrow?: string; heading?: string; text?: string; points?: { text?: string }[]; cta_label?: string; cta_href?: string; image?: { url: string; alt?: string; focal?: { x: number; y: number } };
   image_side?: string; art?: string; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
@@ -44,7 +44,7 @@ export default function FeatureSplit({ eyebrow, heading, text, points = [], cta_
   const at = left ? 'uk-media' : 'uk-media kf-photo--end';
   const photo = image ? (
     <div className={at} style={{ aspectRatio: '5 / 4', borderRadius: 'var(--uk-radius-lg)' }}>
-      <Image src={image.url} alt={image.alt ?? ''} width={1200} height={960} sizes="(max-width: 900px) 100vw, 580px" />
+      <Image src={image.url} focal={image.focal} alt={image.alt ?? ''} width={1200} height={960} sizes="(max-width: 900px) 100vw, 580px" />
     </div>
   ) : art !== 'hide' ? (
     // the theme's artwork (Design: art) fills a media box that holds only a drawing

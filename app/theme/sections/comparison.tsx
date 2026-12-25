@@ -59,7 +59,7 @@ export default function Comparison({ t, site, eyebrow, heading, intro, ours_labe
   const shown = rows.filter((r) => r && r.feature);
   if (!shown.length) return null;
   const ours = ours_label || site?.store.name || '';
-  // the other columns: each one the merchant named or filled in
+  // the other columns: each when the merchant named it or filled it in
   const alts = ([['alt_1', alt_1_label], ['alt_2', alt_2_label]] as const).filter(([k, l]) => l || shown.some((r) => r[k])).map(([k, l]) => ({ key: k, label: l ?? '' }));
   const third = alts.length > 1;
   const caption = t('landing.comparison_caption', { store: site?.store.name ?? '' });
